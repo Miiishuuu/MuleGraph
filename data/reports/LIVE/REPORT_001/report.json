@@ -1,0 +1,6246 @@
+{
+  "session_id": "live_edf728b5e39b",
+  "analysis_type": "LIVE",
+  "dataset_name": "Live Transaction Stream",
+  "threshold": 0.7,
+  "critical_threshold": 0.9,
+  "accounts_checked": 4586,
+  "suspicious_count": 134,
+  "non_suspicious_count": 4452,
+  "rings_detected": 18,
+  "rings": [
+    {
+      "accounts": [
+        "80_RM00105",
+        "81_RM00106",
+        "82_RM00107",
+        "83_RM00108",
+        "84_RM00109",
+        "85_RM00110",
+        "86_RM00111",
+        "87_RS00097",
+        "88_RC00098",
+        "89_RX00099",
+        "90_RM00100",
+        "91_RM00101",
+        "92_RM00102",
+        "93_RM00103",
+        "94_RM00104"
+      ],
+      "size": 15,
+      "risk_sum": 14.9961,
+      "risk_mean": 0.9997,
+      "amount": 216336.02,
+      "shape": "fan-out/fan-in",
+      "summary": "Fan-out/fan-in cluster of 15 accounts transferring $216,336.02 internally (mean risk 1.00).",
+      "ground_truth_share": 1.0,
+      "ring_key": "87d7afc6e0587cc7",
+      "id": 1
+    },
+    {
+      "accounts": [
+        "80_RM00180",
+        "81_RM00181",
+        "82_RS00167",
+        "83_RC00168",
+        "84_RX00169",
+        "85_RM00170",
+        "86_RM00171",
+        "87_RM00172",
+        "88_RM00173",
+        "89_RM00174",
+        "90_RM00175",
+        "91_RM00176",
+        "92_RM00177",
+        "93_RM00178",
+        "94_RM00179"
+      ],
+      "size": 15,
+      "risk_sum": 14.1651,
+      "risk_mean": 0.9443,
+      "amount": 225126.42,
+      "shape": "fan-out/fan-in",
+      "summary": "Fan-out/fan-in cluster of 15 accounts transferring $225,126.42 internally (mean risk 0.94).",
+      "ground_truth_share": 1.0,
+      "ring_key": "09b0841f59313871",
+      "id": 2
+    },
+    {
+      "accounts": [
+        "80_RM00135",
+        "81_RM00136",
+        "82_RM00137",
+        "83_RM00138",
+        "84_RM00139",
+        "85_RS00125",
+        "86_RC00126",
+        "87_RX00127",
+        "88_RM00128",
+        "89_RM00129",
+        "90_RM00130",
+        "91_RM00131",
+        "92_RM00132",
+        "93_RM00133",
+        "94_RM00134"
+      ],
+      "size": 15,
+      "risk_sum": 14.1587,
+      "risk_mean": 0.9439,
+      "amount": 231339.01,
+      "shape": "fan-out/fan-in",
+      "summary": "Fan-out/fan-in cluster of 15 accounts transferring $231,339.01 internally (mean risk 0.94).",
+      "ground_truth_share": 1.0,
+      "ring_key": "198da8b340eb04d3",
+      "id": 3
+    },
+    {
+      "accounts": [
+        "80_RM00150",
+        "81_RM00151",
+        "82_RM00152",
+        "83_RM00153",
+        "85_RS00140",
+        "86_RC00141",
+        "87_RX00142",
+        "88_RM00143",
+        "89_RM00144",
+        "90_RM00145",
+        "91_RM00146",
+        "92_RM00147",
+        "93_RM00148",
+        "94_RM00149"
+      ],
+      "size": 14,
+      "risk_sum": 13.9964,
+      "risk_mean": 0.9997,
+      "amount": 193766.86,
+      "shape": "fan-out/fan-in",
+      "summary": "Fan-out/fan-in cluster of 14 accounts transferring $193,766.86 internally (mean risk 1.00).",
+      "ground_truth_share": 1.0,
+      "ring_key": "0e6744d3472e5972",
+      "id": 4
+    },
+    {
+      "accounts": [
+        "80_RM00165",
+        "81_RM00166",
+        "84_RS00154",
+        "85_RC00155",
+        "86_RX00156",
+        "87_RM00157",
+        "88_RM00158",
+        "89_RM00159",
+        "90_RM00160",
+        "91_RM00161",
+        "92_RM00162",
+        "93_RM00163",
+        "94_RM00164"
+      ],
+      "size": 13,
+      "risk_sum": 12.9968,
+      "risk_mean": 0.9998,
+      "amount": 201268.11,
+      "shape": "fan-out/fan-in",
+      "summary": "Fan-out/fan-in cluster of 13 accounts transferring $201,268.11 internally (mean risk 1.00).",
+      "ground_truth_share": 1.0,
+      "ring_key": "94bd0453fa99b038",
+      "id": 5
+    },
+    {
+      "accounts": [
+        "80_RM00120",
+        "81_RM00121",
+        "82_RM00122",
+        "83_RM00123",
+        "84_RM00124",
+        "87_RS00112",
+        "88_RC00113",
+        "89_RX00114",
+        "90_RM00115",
+        "91_RM00116",
+        "92_RM00117",
+        "93_RM00118",
+        "94_RM00119"
+      ],
+      "size": 13,
+      "risk_sum": 12.9963,
+      "risk_mean": 0.9997,
+      "amount": 153371.96,
+      "shape": "pass-through chain",
+      "summary": "Pass-through chain cluster of 13 accounts transferring $153,371.96 internally (mean risk 1.00).",
+      "ground_truth_share": 1.0,
+      "ring_key": "570293f248822168",
+      "id": 6
+    },
+    {
+      "accounts": [
+        "83_RS00183",
+        "84_RC00184",
+        "85_RX00185",
+        "86_RM00186",
+        "87_RM00187",
+        "88_RM00188",
+        "89_RM00189",
+        "90_RM00190",
+        "91_RM00191",
+        "92_RM00192",
+        "93_RM00193",
+        "94_RM00194"
+      ],
+      "size": 12,
+      "risk_sum": 11.9966,
+      "risk_mean": 0.9997,
+      "amount": 127746.43,
+      "shape": "pass-through chain",
+      "summary": "Pass-through chain cluster of 12 accounts transferring $127,746.43 internally (mean risk 1.00).",
+      "ground_truth_share": 1.0,
+      "ring_key": "f8cb61b9de876fca",
+      "id": 7
+    },
+    {
+      "accounts": [
+        "87_PT00247",
+        "88_PT00248",
+        "89_PT00249",
+        "90_PT00250",
+        "91_PT00251"
+      ],
+      "size": 5,
+      "risk_sum": 4.9977,
+      "risk_mean": 0.9995,
+      "amount": 101456.29,
+      "shape": "pass-through chain",
+      "summary": "Pass-through chain cluster of 5 accounts transferring $101,456.29 internally (mean risk 1.00).",
+      "ground_truth_share": 1.0,
+      "ring_key": "8e94ab7e5a9fff34",
+      "id": 8
+    },
+    {
+      "accounts": [
+        "80_PT00270",
+        "81_PT00271",
+        "92_PT00267",
+        "93_PT00268",
+        "94_PT00269"
+      ],
+      "size": 5,
+      "risk_sum": 4.9977,
+      "risk_mean": 0.9995,
+      "amount": 99727.29,
+      "shape": "pass-through chain",
+      "summary": "Pass-through chain cluster of 5 accounts transferring $99,727.29 internally (mean risk 1.00).",
+      "ground_truth_share": 1.0,
+      "ring_key": "c8f35fb6c9bb7318",
+      "id": 9
+    },
+    {
+      "accounts": [
+        "82_PT00257",
+        "83_PT00258",
+        "84_PT00259",
+        "85_PT00260",
+        "86_PT00261"
+      ],
+      "size": 5,
+      "risk_sum": 4.9963,
+      "risk_mean": 0.9993,
+      "amount": 84612.78,
+      "shape": "pass-through chain",
+      "summary": "Pass-through chain cluster of 5 accounts transferring $84,612.78 internally (mean risk 1.00).",
+      "ground_truth_share": 1.0,
+      "ring_key": "e75a25b4f6b37de0",
+      "id": 10
+    },
+    {
+      "accounts": [
+        "87_PT00262",
+        "88_PT00263",
+        "89_PT00264",
+        "90_PT00265",
+        "91_PT00266"
+      ],
+      "size": 5,
+      "risk_sum": 4.486,
+      "risk_mean": 0.8972,
+      "amount": 67965.11,
+      "shape": "pass-through chain",
+      "summary": "Pass-through chain cluster of 5 accounts transferring $67,965.11 internally (mean risk 0.90).",
+      "ground_truth_share": 1.0,
+      "ring_key": "bd692a0a9c0f2a31",
+      "id": 11
+    },
+    {
+      "accounts": [
+        "80_PT00255",
+        "81_PT00256",
+        "92_PT00252",
+        "93_PT00253",
+        "94_PT00254"
+      ],
+      "size": 5,
+      "risk_sum": 4.486,
+      "risk_mean": 0.8972,
+      "amount": 66560.16,
+      "shape": "pass-through chain",
+      "summary": "Pass-through chain cluster of 5 accounts transferring $66,560.16 internally (mean risk 0.90).",
+      "ground_truth_share": 1.0,
+      "ring_key": "725a65e631f1eb60",
+      "id": 12
+    },
+    {
+      "accounts": [
+        "86_CY00216",
+        "87_CY00217",
+        "88_CY00218"
+      ],
+      "size": 3,
+      "risk_sum": 2.9999,
+      "risk_mean": 1.0,
+      "amount": 58213.07,
+      "shape": "cycle",
+      "summary": "Cycle cluster of 3 accounts transferring $58,213.07 internally (mean risk 1.00).",
+      "ground_truth_share": 1.0,
+      "ring_key": "9cc594dfc6daca04",
+      "id": 13
+    },
+    {
+      "accounts": [
+        "92_CY00207",
+        "93_CY00208",
+        "94_CY00209"
+      ],
+      "size": 3,
+      "risk_sum": 2.9999,
+      "risk_mean": 1.0,
+      "amount": 56960.02,
+      "shape": "cycle",
+      "summary": "Cycle cluster of 3 accounts transferring $56,960.02 internally (mean risk 1.00).",
+      "ground_truth_share": 1.0,
+      "ring_key": "b85fbd36b377f67b",
+      "id": 14
+    },
+    {
+      "accounts": [
+        "83_CY00213",
+        "84_CY00214",
+        "85_CY00215"
+      ],
+      "size": 3,
+      "risk_sum": 2.9999,
+      "risk_mean": 1.0,
+      "amount": 56390.83,
+      "shape": "cycle",
+      "summary": "Cycle cluster of 3 accounts transferring $56,390.83 internally (mean risk 1.00).",
+      "ground_truth_share": 1.0,
+      "ring_key": "fdd75bd811d70dbf",
+      "id": 15
+    },
+    {
+      "accounts": [
+        "89_CY00219",
+        "90_CY00220",
+        "91_CY00221"
+      ],
+      "size": 3,
+      "risk_sum": 2.9999,
+      "risk_mean": 1.0,
+      "amount": 55533.31,
+      "shape": "cycle",
+      "summary": "Cycle cluster of 3 accounts transferring $55,533.31 internally (mean risk 1.00).",
+      "ground_truth_share": 1.0,
+      "ring_key": "45fd295ef069889e",
+      "id": 16
+    },
+    {
+      "accounts": [
+        "80_CY00210",
+        "81_CY00211",
+        "82_CY00212"
+      ],
+      "size": 3,
+      "risk_sum": 2.9999,
+      "risk_mean": 1.0,
+      "amount": 50601.42,
+      "shape": "cycle",
+      "summary": "Cycle cluster of 3 accounts transferring $50,601.42 internally (mean risk 1.00).",
+      "ground_truth_share": 1.0,
+      "ring_key": "39a03e4e6a38a067",
+      "id": 17
+    },
+    {
+      "accounts": [
+        "14_N03864",
+        "17_N04139",
+        "18_N01707",
+        "20_N04823",
+        "21_N03955",
+        "22_N04640",
+        "22_N04918",
+        "25_N03764",
+        "26_N03362",
+        "29_N00074",
+        "29_N01097",
+        "29_N01500",
+        "29_N05508",
+        "31_N00187",
+        "34_N05346",
+        "37_N00785",
+        "38_N00290",
+        "39_N00364",
+        "42_N01350",
+        "42_N01955",
+        "42_N03101",
+        "44_N04715",
+        "45_N03382",
+        "47_N00977",
+        "48_N01185",
+        "62_M004",
+        "63_M010",
+        "64_M001",
+        "64_M011",
+        "66_M002",
+        "67_M022",
+        "68_M006",
+        "68_M008",
+        "68_M012",
+        "68_M015",
+        "71_M021",
+        "71_M023",
+        "72_M000",
+        "73_M017",
+        "74_M005",
+        "76_M003",
+        "76_M020",
+        "76_M024",
+        "77_M007",
+        "77_M014",
+        "77_M016",
+        "78_M009",
+        "78_M013",
+        "79_M018",
+        "79_M019"
+      ],
+      "size": 50,
+      "risk_sum": 1.1786,
+      "risk_mean": 0.0236,
+      "amount": 581053.49,
+      "shape": "fan-out/fan-in",
+      "summary": "Fan-out/fan-in cluster of 50 accounts transferring $581,053.49 internally (mean risk 0.02).",
+      "ground_truth_share": 0.0,
+      "ring_key": "9adcba94aa9964b3",
+      "id": 18
+    }
+  ],
+  "total_suspicious_amt": 2628028.58,
+  "critical_alerts_count": 133,
+  "high_risk_accounts": 134,
+  "suspicious_accounts": [
+    {
+      "acc": "80_CY00210",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 3,
+      "out_cnt": 3,
+      "in_amt": 16527.55,
+      "out_amt": 17209.02,
+      "senders": [
+        "82_CY00212"
+      ],
+      "receivers": [
+        "81_CY00211"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Involved in 1 directed 3-hop cycle(s) within 6 hours (80_CY00210 -> 81_CY00211 -> 82_CY00212 -> 80_CY00210)"
+      ],
+      "ring_id": 17,
+      "ring_code": "MR-017",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-07T22:41:00Z"
+    },
+    {
+      "acc": "81_CY00211",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 3,
+      "out_cnt": 3,
+      "in_amt": 17209.02,
+      "out_amt": 16864.85,
+      "senders": [
+        "80_CY00210"
+      ],
+      "receivers": [
+        "82_CY00212"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Involved in 1 directed 3-hop cycle(s) within 6 hours (80_CY00210 -> 81_CY00211 -> 82_CY00212 -> 80_CY00210)",
+        "Forwarded 80-100% of incoming money within 30 minutes, 3 times"
+      ],
+      "ring_id": 17,
+      "ring_code": "MR-017",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-07T22:33:00Z"
+    },
+    {
+      "acc": "82_CY00212",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 3,
+      "out_cnt": 3,
+      "in_amt": 16864.85,
+      "out_amt": 16527.55,
+      "senders": [
+        "81_CY00211"
+      ],
+      "receivers": [
+        "80_CY00210"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Involved in 1 directed 3-hop cycle(s) within 6 hours (80_CY00210 -> 81_CY00211 -> 82_CY00212 -> 80_CY00210)",
+        "Forwarded 80-100% of incoming money within 30 minutes, 3 times"
+      ],
+      "ring_id": 17,
+      "ring_code": "MR-017",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-07T22:41:00Z"
+    },
+    {
+      "acc": "83_CY00213",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 3,
+      "out_cnt": 3,
+      "in_amt": 18418.5,
+      "out_amt": 19177.95,
+      "senders": [
+        "85_CY00215"
+      ],
+      "receivers": [
+        "84_CY00214"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Involved in 1 directed 3-hop cycle(s) within 6 hours (83_CY00213 -> 84_CY00214 -> 85_CY00215 -> 83_CY00213)"
+      ],
+      "ring_id": 15,
+      "ring_code": "MR-015",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T10:16:00Z"
+    },
+    {
+      "acc": "84_CY00214",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 3,
+      "out_cnt": 3,
+      "in_amt": 19177.95,
+      "out_amt": 18794.38,
+      "senders": [
+        "83_CY00213"
+      ],
+      "receivers": [
+        "85_CY00215"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Involved in 1 directed 3-hop cycle(s) within 6 hours (83_CY00213 -> 84_CY00214 -> 85_CY00215 -> 83_CY00213)",
+        "Forwarded 80-100% of incoming money within 30 minutes, 3 times"
+      ],
+      "ring_id": 15,
+      "ring_code": "MR-015",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T10:08:00Z"
+    },
+    {
+      "acc": "85_CY00215",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 3,
+      "out_cnt": 3,
+      "in_amt": 18794.38,
+      "out_amt": 18418.5,
+      "senders": [
+        "84_CY00214"
+      ],
+      "receivers": [
+        "83_CY00213"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Involved in 1 directed 3-hop cycle(s) within 6 hours (83_CY00213 -> 84_CY00214 -> 85_CY00215 -> 83_CY00213)",
+        "Forwarded 80-100% of incoming money within 30 minutes, 3 times"
+      ],
+      "ring_id": 15,
+      "ring_code": "MR-015",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T10:16:00Z"
+    },
+    {
+      "acc": "83_PT00258",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 4,
+      "out_cnt": 4,
+      "in_amt": 22129.24,
+      "out_amt": 21465.37,
+      "senders": [
+        "82_PT00257"
+      ],
+      "receivers": [
+        "84_PT00259"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Forwarded 80-100% of incoming money within 30 minutes, 4 times"
+      ],
+      "ring_id": 10,
+      "ring_code": "MR-010",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T19:43:00Z"
+    },
+    {
+      "acc": "84_PT00259",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 4,
+      "out_cnt": 4,
+      "in_amt": 21465.37,
+      "out_amt": 20821.41,
+      "senders": [
+        "83_PT00258"
+      ],
+      "receivers": [
+        "85_PT00260"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Forwarded 80-100% of incoming money within 30 minutes, 4 times"
+      ],
+      "ring_id": 10,
+      "ring_code": "MR-010",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T19:55:00Z"
+    },
+    {
+      "acc": "88_PT00248",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 4,
+      "out_cnt": 4,
+      "in_amt": 26534.42,
+      "out_amt": 25738.39,
+      "senders": [
+        "87_PT00247"
+      ],
+      "receivers": [
+        "89_PT00249"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Forwarded 80-100% of incoming money within 30 minutes, 4 times"
+      ],
+      "ring_id": 8,
+      "ring_code": "MR-008",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T02:36:00Z"
+    },
+    {
+      "acc": "89_PT00249",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 4,
+      "out_cnt": 4,
+      "in_amt": 25738.39,
+      "out_amt": 24966.23,
+      "senders": [
+        "88_PT00248"
+      ],
+      "receivers": [
+        "90_PT00250"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Forwarded 80-100% of incoming money within 30 minutes, 4 times"
+      ],
+      "ring_id": 8,
+      "ring_code": "MR-008",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T02:48:00Z"
+    },
+    {
+      "acc": "86_CY00216",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 3,
+      "out_cnt": 3,
+      "in_amt": 19013.68,
+      "out_amt": 19797.67,
+      "senders": [
+        "88_CY00218"
+      ],
+      "receivers": [
+        "87_CY00217"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Involved in 1 directed 3-hop cycle(s) within 6 hours (86_CY00216 -> 87_CY00217 -> 88_CY00218 -> 86_CY00216)"
+      ],
+      "ring_id": 13,
+      "ring_code": "MR-013",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T22:31:00Z"
+    },
+    {
+      "acc": "87_CY00217",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 3,
+      "out_cnt": 3,
+      "in_amt": 19797.67,
+      "out_amt": 19401.72,
+      "senders": [
+        "86_CY00216"
+      ],
+      "receivers": [
+        "88_CY00218"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Involved in 1 directed 3-hop cycle(s) within 6 hours (86_CY00216 -> 87_CY00217 -> 88_CY00218 -> 86_CY00216)",
+        "Forwarded 80-100% of incoming money within 30 minutes, 3 times"
+      ],
+      "ring_id": 13,
+      "ring_code": "MR-013",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T22:23:00Z"
+    },
+    {
+      "acc": "88_CY00218",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 3,
+      "out_cnt": 3,
+      "in_amt": 19401.72,
+      "out_amt": 19013.68,
+      "senders": [
+        "87_CY00217"
+      ],
+      "receivers": [
+        "86_CY00216"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Involved in 1 directed 3-hop cycle(s) within 6 hours (86_CY00216 -> 87_CY00217 -> 88_CY00218 -> 86_CY00216)",
+        "Forwarded 80-100% of incoming money within 30 minutes, 3 times"
+      ],
+      "ring_id": 13,
+      "ring_code": "MR-013",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T22:31:00Z"
+    },
+    {
+      "acc": "89_RM00159",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 9269.21,
+      "out_amt": 8655.1,
+      "senders": [
+        "84_RS00154"
+      ],
+      "receivers": [
+        "85_RC00155"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 5,
+      "ring_code": "MR-005",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T23:10:00Z"
+    },
+    {
+      "acc": "93_PT00268",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 4,
+      "out_cnt": 4,
+      "in_amt": 26082.23,
+      "out_amt": 25299.75,
+      "senders": [
+        "92_PT00267"
+      ],
+      "receivers": [
+        "94_PT00269"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Forwarded 80-100% of incoming money within 30 minutes, 4 times"
+      ],
+      "ring_id": 9,
+      "ring_code": "MR-009",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T15:58:00Z"
+    },
+    {
+      "acc": "89_CY00219",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 3,
+      "out_cnt": 3,
+      "in_amt": 18138.41,
+      "out_amt": 18886.31,
+      "senders": [
+        "91_CY00221"
+      ],
+      "receivers": [
+        "90_CY00220"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Involved in 1 directed 3-hop cycle(s) within 6 hours (89_CY00219 -> 90_CY00220 -> 91_CY00221 -> 89_CY00219)"
+      ],
+      "ring_id": 16,
+      "ring_code": "MR-016",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T11:03:00Z"
+    },
+    {
+      "acc": "90_CY00220",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 3,
+      "out_cnt": 3,
+      "in_amt": 18886.31,
+      "out_amt": 18508.59,
+      "senders": [
+        "89_CY00219"
+      ],
+      "receivers": [
+        "91_CY00221"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Involved in 1 directed 3-hop cycle(s) within 6 hours (89_CY00219 -> 90_CY00220 -> 91_CY00221 -> 89_CY00219)",
+        "Forwarded 80-100% of incoming money within 30 minutes, 3 times"
+      ],
+      "ring_id": 16,
+      "ring_code": "MR-016",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T10:55:00Z"
+    },
+    {
+      "acc": "91_CY00221",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 3,
+      "out_cnt": 3,
+      "in_amt": 18508.59,
+      "out_amt": 18138.41,
+      "senders": [
+        "90_CY00220"
+      ],
+      "receivers": [
+        "89_CY00219"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Involved in 1 directed 3-hop cycle(s) within 6 hours (89_CY00219 -> 90_CY00220 -> 91_CY00221 -> 89_CY00219)",
+        "Forwarded 80-100% of incoming money within 30 minutes, 3 times"
+      ],
+      "ring_id": 16,
+      "ring_code": "MR-016",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T11:03:00Z"
+    },
+    {
+      "acc": "80_PT00270",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 4,
+      "out_cnt": 4,
+      "in_amt": 24540.77,
+      "out_amt": 23804.54,
+      "senders": [
+        "94_PT00269"
+      ],
+      "receivers": [
+        "81_PT00271"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Forwarded 80-100% of incoming money within 30 minutes, 4 times"
+      ],
+      "ring_id": 9,
+      "ring_code": "MR-009",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T16:22:00Z"
+    },
+    {
+      "acc": "92_CY00207",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 3,
+      "out_cnt": 3,
+      "in_amt": 18604.4,
+      "out_amt": 19371.52,
+      "senders": [
+        "94_CY00209"
+      ],
+      "receivers": [
+        "93_CY00208"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Involved in 1 directed 3-hop cycle(s) within 6 hours (93_CY00208 -> 94_CY00209 -> 92_CY00207 -> 93_CY00208)"
+      ],
+      "ring_id": 14,
+      "ring_code": "MR-014",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T17:31:00Z"
+    },
+    {
+      "acc": "93_CY00208",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 3,
+      "out_cnt": 3,
+      "in_amt": 19371.52,
+      "out_amt": 18984.1,
+      "senders": [
+        "92_CY00207"
+      ],
+      "receivers": [
+        "94_CY00209"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Involved in 1 directed 3-hop cycle(s) within 6 hours (93_CY00208 -> 94_CY00209 -> 92_CY00207 -> 93_CY00208)",
+        "Forwarded 80-100% of incoming money within 30 minutes, 3 times"
+      ],
+      "ring_id": 14,
+      "ring_code": "MR-014",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T17:23:00Z"
+    },
+    {
+      "acc": "94_CY00209",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 3,
+      "out_cnt": 3,
+      "in_amt": 18984.1,
+      "out_amt": 18604.4,
+      "senders": [
+        "93_CY00208"
+      ],
+      "receivers": [
+        "92_CY00207"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Involved in 1 directed 3-hop cycle(s) within 6 hours (93_CY00208 -> 94_CY00209 -> 92_CY00207 -> 93_CY00208)",
+        "Forwarded 80-100% of incoming money within 30 minutes, 3 times"
+      ],
+      "ring_id": 14,
+      "ring_code": "MR-014",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T17:31:00Z"
+    },
+    {
+      "acc": "89_RM00144",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 8723.08,
+      "out_amt": 7862.67,
+      "senders": [
+        "85_RS00140"
+      ],
+      "receivers": [
+        "86_RC00141"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 4,
+      "ring_code": "MR-004",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-07T16:48:00Z"
+    },
+    {
+      "acc": "91_RM00146",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 9138.34,
+      "out_amt": 8539.62,
+      "senders": [
+        "85_RS00140"
+      ],
+      "receivers": [
+        "86_RC00141"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 4,
+      "ring_code": "MR-004",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-07T17:10:00Z"
+    },
+    {
+      "acc": "89_RM00189",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 8170.82,
+      "out_amt": 7624.8,
+      "senders": [
+        "83_RS00183"
+      ],
+      "receivers": [
+        "84_RC00184"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 7,
+      "ring_code": "MR-007",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T06:48:00Z"
+    },
+    {
+      "acc": "87_RM00187",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 9222.77,
+      "out_amt": 8665.35,
+      "senders": [
+        "83_RS00183"
+      ],
+      "receivers": [
+        "84_RC00184"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 7,
+      "ring_code": "MR-007",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T07:31:00Z"
+    },
+    {
+      "acc": "91_RM00161",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 9183.65,
+      "out_amt": 8983.35,
+      "senders": [
+        "84_RS00154"
+      ],
+      "receivers": [
+        "85_RC00155"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 5,
+      "ring_code": "MR-005",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T22:54:00Z"
+    },
+    {
+      "acc": "80_RM00165",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 7847.48,
+      "out_amt": 7604.13,
+      "senders": [
+        "84_RS00154"
+      ],
+      "receivers": [
+        "85_RC00155"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 5,
+      "ring_code": "MR-005",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T22:56:00Z"
+    },
+    {
+      "acc": "90_RM00160",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 7723.28,
+      "out_amt": 7381.33,
+      "senders": [
+        "84_RS00154"
+      ],
+      "receivers": [
+        "85_RC00155"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 5,
+      "ring_code": "MR-005",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T23:31:00Z"
+    },
+    {
+      "acc": "89_RM00129",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 9041.68,
+      "out_amt": 8936.41,
+      "senders": [
+        "85_RS00125"
+      ],
+      "receivers": [
+        "86_RC00126"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 3,
+      "ring_code": "MR-003",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T07:26:00Z"
+    },
+    {
+      "acc": "94_RM00134",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 9103.5,
+      "out_amt": 8924.87,
+      "senders": [
+        "85_RS00125"
+      ],
+      "receivers": [
+        "86_RC00126"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 3,
+      "ring_code": "MR-003",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T07:41:00Z"
+    },
+    {
+      "acc": "83_RM00138",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 8977.4,
+      "out_amt": 8411.91,
+      "senders": [
+        "85_RS00125"
+      ],
+      "receivers": [
+        "86_RC00126"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 3,
+      "ring_code": "MR-003",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T07:45:00Z"
+    },
+    {
+      "acc": "83_RM00108",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 8621.11,
+      "out_amt": 8322.69,
+      "senders": [
+        "87_RS00097"
+      ],
+      "receivers": [
+        "88_RC00098"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 1,
+      "ring_code": "MR-001",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T20:26:00Z"
+    },
+    {
+      "acc": "81_RM00106",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 8894.43,
+      "out_amt": 8727.12,
+      "senders": [
+        "87_RS00097"
+      ],
+      "receivers": [
+        "88_RC00098"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 1,
+      "ring_code": "MR-001",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T20:36:00Z"
+    },
+    {
+      "acc": "87_RM00172",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 8008.91,
+      "out_amt": 7730.74,
+      "senders": [
+        "82_RS00167"
+      ],
+      "receivers": [
+        "83_RC00168"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 2,
+      "ring_code": "MR-002",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-10T02:33:00Z"
+    },
+    {
+      "acc": "90_RM00175",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 8204.54,
+      "out_amt": 8029.04,
+      "senders": [
+        "82_RS00167"
+      ],
+      "receivers": [
+        "83_RC00168"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 2,
+      "ring_code": "MR-002",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-10T02:50:00Z"
+    },
+    {
+      "acc": "89_RM00174",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 8947.63,
+      "out_amt": 8698.76,
+      "senders": [
+        "82_RS00167"
+      ],
+      "receivers": [
+        "83_RC00168"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 2,
+      "ring_code": "MR-002",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-10T03:29:00Z"
+    },
+    {
+      "acc": "80_RM00180",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 7761.57,
+      "out_amt": 7660.14,
+      "senders": [
+        "82_RS00167"
+      ],
+      "receivers": [
+        "83_RC00168"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 2,
+      "ring_code": "MR-002",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-10T03:31:00Z"
+    },
+    {
+      "acc": "86_RC00141",
+      "role": "Collector / Destination",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 11,
+      "out_cnt": 1,
+      "in_amt": 65515.26,
+      "out_amt": 58963.75,
+      "senders": [
+        "80_RM00150",
+        "81_RM00151",
+        "82_RM00152",
+        "83_RM00153",
+        "88_RM00143",
+        "89_RM00144",
+        "90_RM00145",
+        "91_RM00146",
+        "92_RM00147",
+        "93_RM00148"
+      ],
+      "receivers": [
+        "87_RX00142"
+      ],
+      "connected_count": 11,
+      "max_hops": 3,
+      "reasons": [
+        "Low fund retention: forwarded 90.0% across 11 incoming transfers ($58,963.75 of $65,515.26)",
+        "Received from 11 distinct accounts on 2022-09-07"
+      ],
+      "ring_id": 4,
+      "ring_code": "MR-004",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-07T17:44:00Z"
+    },
+    {
+      "acc": "88_RC00113",
+      "role": "Collector / Destination",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 10,
+      "out_cnt": 1,
+      "in_amt": 51970.23,
+      "out_amt": 46773.19,
+      "senders": [
+        "80_RM00120",
+        "81_RM00121",
+        "82_RM00122",
+        "83_RM00123",
+        "84_RM00124",
+        "90_RM00115",
+        "91_RM00116",
+        "92_RM00117",
+        "93_RM00118",
+        "94_RM00119"
+      ],
+      "receivers": [
+        "89_RX00114"
+      ],
+      "connected_count": 11,
+      "max_hops": 3,
+      "reasons": [
+        "Low fund retention: forwarded 90.0% across 10 incoming transfers ($46,773.19 of $51,970.23)"
+      ],
+      "ring_id": 6,
+      "ring_code": "MR-006",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T00:58:00Z"
+    },
+    {
+      "acc": "84_RC00184",
+      "role": "Collector / Destination",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 9,
+      "out_cnt": 1,
+      "in_amt": 43200.38,
+      "out_amt": 38880.34,
+      "senders": [
+        "86_RM00186",
+        "87_RM00187",
+        "88_RM00188",
+        "89_RM00189",
+        "90_RM00190",
+        "91_RM00191",
+        "92_RM00192",
+        "93_RM00193",
+        "94_RM00194"
+      ],
+      "receivers": [
+        "85_RX00185"
+      ],
+      "connected_count": 10,
+      "max_hops": 3,
+      "reasons": [
+        "Low fund retention: forwarded 90.0% across 9 incoming transfers ($38,880.34 of $43,200.38)"
+      ],
+      "ring_id": 7,
+      "ring_code": "MR-007",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T07:46:00Z"
+    },
+    {
+      "acc": "85_RC00155",
+      "role": "Collector / Destination",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 10,
+      "out_cnt": 1,
+      "in_amt": 68161.0,
+      "out_amt": 61344.91,
+      "senders": [
+        "80_RM00165",
+        "81_RM00166",
+        "87_RM00157",
+        "88_RM00158",
+        "89_RM00159",
+        "90_RM00160",
+        "91_RM00161",
+        "92_RM00162",
+        "93_RM00163",
+        "94_RM00164"
+      ],
+      "receivers": [
+        "86_RX00156"
+      ],
+      "connected_count": 11,
+      "max_hops": 3,
+      "reasons": [
+        "Low fund retention: forwarded 90.0% across 10 incoming transfers ($61,344.91 of $68,161.00)",
+        "Received from 10 distinct accounts on 2022-09-08"
+      ],
+      "ring_id": 5,
+      "ring_code": "MR-005",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T23:52:00Z"
+    },
+    {
+      "acc": "86_RC00126",
+      "role": "Collector / Destination",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 12,
+      "out_cnt": 1,
+      "in_amt": 78237.59,
+      "out_amt": 70413.83,
+      "senders": [
+        "80_RM00135",
+        "81_RM00136",
+        "82_RM00137",
+        "83_RM00138",
+        "84_RM00139",
+        "88_RM00128",
+        "89_RM00129",
+        "90_RM00130",
+        "91_RM00131",
+        "92_RM00132"
+      ],
+      "receivers": [
+        "87_RX00127"
+      ],
+      "connected_count": 11,
+      "max_hops": 3,
+      "reasons": [
+        "Low fund retention: forwarded 90.0% across 12 incoming transfers ($70,413.83 of $78,237.59)",
+        "Received from 12 distinct accounts on 2022-09-09"
+      ],
+      "ring_id": 3,
+      "ring_code": "MR-003",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T08:05:00Z"
+    },
+    {
+      "acc": "88_RC00098",
+      "role": "Collector / Destination",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 12,
+      "out_cnt": 1,
+      "in_amt": 73193.86,
+      "out_amt": 65874.46,
+      "senders": [
+        "80_RM00105",
+        "81_RM00106",
+        "82_RM00107",
+        "83_RM00108",
+        "84_RM00109",
+        "85_RM00110",
+        "86_RM00111",
+        "90_RM00100",
+        "91_RM00101",
+        "92_RM00102"
+      ],
+      "receivers": [
+        "89_RX00099"
+      ],
+      "connected_count": 11,
+      "max_hops": 3,
+      "reasons": [
+        "Low fund retention: forwarded 90.0% across 12 incoming transfers ($65,874.46 of $73,193.86)",
+        "Received from 12 distinct accounts on 2022-09-09"
+      ],
+      "ring_id": 1,
+      "ring_code": "MR-001",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T21:31:00Z"
+    },
+    {
+      "acc": "83_RC00168",
+      "role": "Collector / Destination",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 13,
+      "out_cnt": 1,
+      "in_amt": 77700.5,
+      "out_amt": 69930.45,
+      "senders": [
+        "80_RM00180",
+        "81_RM00181",
+        "82_RM00182",
+        "85_RM00170",
+        "86_RM00171",
+        "87_RM00172",
+        "88_RM00173",
+        "89_RM00174",
+        "90_RM00175",
+        "91_RM00176"
+      ],
+      "receivers": [
+        "84_RX00169"
+      ],
+      "connected_count": 11,
+      "max_hops": 3,
+      "reasons": [
+        "Low fund retention: forwarded 90.0% across 13 incoming transfers ($69,930.45 of $77,700.50)",
+        "Received from 13 distinct accounts on 2022-09-10"
+      ],
+      "ring_id": 2,
+      "ring_code": "MR-002",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-10T03:46:00Z"
+    },
+    {
+      "acc": "88_PT00263",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 4,
+      "out_cnt": 4,
+      "in_amt": 17775.29,
+      "out_amt": 17242.03,
+      "senders": [
+        "87_PT00262"
+      ],
+      "receivers": [
+        "89_PT00264"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Forwarded 80-100% of incoming money within 30 minutes, 4 times"
+      ],
+      "ring_id": 11,
+      "ring_code": "MR-011",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-07T18:55:00Z"
+    },
+    {
+      "acc": "82_RM00122",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 7380.18,
+      "out_amt": 6677.73,
+      "senders": [
+        "87_RS00112"
+      ],
+      "receivers": [
+        "88_RC00113"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 6,
+      "ring_code": "MR-006",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T00:16:00Z"
+    },
+    {
+      "acc": "93_RM00118",
+      "role": "Mule / Intermediary",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 7265.47,
+      "out_amt": 6776.92,
+      "senders": [
+        "87_RS00112"
+      ],
+      "receivers": [
+        "88_RC00113"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 6,
+      "ring_code": "MR-006",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T00:29:00Z"
+    },
+    {
+      "acc": "90_PT00265",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 4,
+      "out_cnt": 4,
+      "in_amt": 16724.77,
+      "out_amt": 16223.02,
+      "senders": [
+        "89_PT00264"
+      ],
+      "receivers": [
+        "91_PT00266"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Forwarded 80-100% of incoming money within 30 minutes, 4 times"
+      ],
+      "ring_id": 11,
+      "ring_code": "MR-011",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-07T19:19:00Z"
+    },
+    {
+      "acc": "94_PT00254",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 4,
+      "out_cnt": 4,
+      "in_amt": 16885.61,
+      "out_amt": 16379.04,
+      "senders": [
+        "93_PT00253"
+      ],
+      "receivers": [
+        "80_PT00255"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Forwarded 80-100% of incoming money within 30 minutes, 4 times"
+      ],
+      "ring_id": 12,
+      "ring_code": "MR-012",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T13:13:00Z"
+    },
+    {
+      "acc": "80_PT00255",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 4,
+      "out_cnt": 4,
+      "in_amt": 16379.04,
+      "out_amt": 15887.67,
+      "senders": [
+        "94_PT00254"
+      ],
+      "receivers": [
+        "81_PT00256"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Forwarded 80-100% of incoming money within 30 minutes, 4 times"
+      ],
+      "ring_id": 12,
+      "ring_code": "MR-012",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T13:25:00Z"
+    },
+    {
+      "acc": "85_PT00260",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 4,
+      "out_cnt": 4,
+      "in_amt": 20821.41,
+      "out_amt": 20196.76,
+      "senders": [
+        "84_PT00259"
+      ],
+      "receivers": [
+        "86_PT00261"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Forwarded 80-100% of incoming money within 30 minutes, 4 times"
+      ],
+      "ring_id": 10,
+      "ring_code": "MR-010",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T20:07:00Z"
+    },
+    {
+      "acc": "90_PT00250",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 4,
+      "out_cnt": 4,
+      "in_amt": 24966.23,
+      "out_amt": 24217.25,
+      "senders": [
+        "89_PT00249"
+      ],
+      "receivers": [
+        "91_PT00251"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Forwarded 80-100% of incoming money within 30 minutes, 4 times"
+      ],
+      "ring_id": 8,
+      "ring_code": "MR-008",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T03:00:00Z"
+    },
+    {
+      "acc": "94_PT00269",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 4,
+      "out_cnt": 4,
+      "in_amt": 25299.75,
+      "out_amt": 24540.77,
+      "senders": [
+        "93_PT00268"
+      ],
+      "receivers": [
+        "80_PT00270"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Forwarded 80-100% of incoming money within 30 minutes, 4 times"
+      ],
+      "ring_id": 9,
+      "ring_code": "MR-009",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T16:10:00Z"
+    },
+    {
+      "acc": "80_RM00150",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 8443.33,
+      "out_amt": 8344.55,
+      "senders": [
+        "85_RS00140"
+      ],
+      "receivers": [
+        "86_RC00141"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 4,
+      "ring_code": "MR-004",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-07T17:13:00Z"
+    },
+    {
+      "acc": "94_RM00164",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 8084.47,
+      "out_amt": 7768.1,
+      "senders": [
+        "84_RS00154"
+      ],
+      "receivers": [
+        "85_RC00155"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 5,
+      "ring_code": "MR-005",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T23:05:00Z"
+    },
+    {
+      "acc": "93_RM00163",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 8640.18,
+      "out_amt": 8095.24,
+      "senders": [
+        "84_RS00154"
+      ],
+      "receivers": [
+        "85_RC00155"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 5,
+      "ring_code": "MR-005",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T23:07:00Z"
+    },
+    {
+      "acc": "80_RM00135",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 8906.08,
+      "out_amt": 8662.17,
+      "senders": [
+        "85_RS00125"
+      ],
+      "receivers": [
+        "86_RC00126"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 3,
+      "ring_code": "MR-003",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T07:16:00Z"
+    },
+    {
+      "acc": "81_RM00136",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 8630.36,
+      "out_amt": 7954.54,
+      "senders": [
+        "85_RS00125"
+      ],
+      "receivers": [
+        "86_RC00126"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 3,
+      "ring_code": "MR-003",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T07:21:00Z"
+    },
+    {
+      "acc": "80_RM00105",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 8000.0,
+      "out_amt": 7256.49,
+      "senders": [
+        "87_RS00097"
+      ],
+      "receivers": [
+        "88_RC00098"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 1,
+      "ring_code": "MR-001",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T21:04:00Z"
+    },
+    {
+      "acc": "82_RM00107",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 8656.59,
+      "out_amt": 8317.57,
+      "senders": [
+        "87_RS00097"
+      ],
+      "receivers": [
+        "88_RC00098"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 1,
+      "ring_code": "MR-001",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T21:11:00Z"
+    },
+    {
+      "acc": "86_RM00111",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 7799.81,
+      "out_amt": 7280.34,
+      "senders": [
+        "87_RS00097"
+      ],
+      "receivers": [
+        "88_RC00098"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 1,
+      "ring_code": "MR-001",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T21:11:00Z"
+    },
+    {
+      "acc": "81_RM00181",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 8721.92,
+      "out_amt": 8077.3,
+      "senders": [
+        "82_RS00167"
+      ],
+      "receivers": [
+        "83_RC00168"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 2,
+      "ring_code": "MR-002",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-10T03:09:00Z"
+    },
+    {
+      "acc": "93_PT00253",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 4,
+      "out_cnt": 4,
+      "in_amt": 17407.84,
+      "out_amt": 16885.61,
+      "senders": [
+        "92_PT00252"
+      ],
+      "receivers": [
+        "94_PT00254"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Forwarded 80-100% of incoming money within 30 minutes, 4 times"
+      ],
+      "ring_id": 12,
+      "ring_code": "MR-012",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T13:01:00Z"
+    },
+    {
+      "acc": "81_RM00166",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 7312.65,
+      "out_amt": 6952.11,
+      "senders": [
+        "84_RS00154"
+      ],
+      "receivers": [
+        "85_RC00155"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 5,
+      "ring_code": "MR-005",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T23:12:00Z"
+    },
+    {
+      "acc": "89_PT00264",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 4,
+      "out_cnt": 4,
+      "in_amt": 17242.03,
+      "out_amt": 16724.77,
+      "senders": [
+        "88_PT00263"
+      ],
+      "receivers": [
+        "90_PT00265"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Forwarded 80-100% of incoming money within 30 minutes, 4 times"
+      ],
+      "ring_id": 11,
+      "ring_code": "MR-011",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-07T19:07:00Z"
+    },
+    {
+      "acc": "92_RM00147",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 7171.42,
+      "out_amt": 6778.36,
+      "senders": [
+        "85_RS00140"
+      ],
+      "receivers": [
+        "86_RC00141"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 4,
+      "ring_code": "MR-004",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-07T16:59:00Z"
+    },
+    {
+      "acc": "83_RM00153",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 5492.8,
+      "out_amt": 5141.67,
+      "senders": [
+        "85_RS00140"
+      ],
+      "receivers": [
+        "86_RC00141"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 4,
+      "ring_code": "MR-004",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-07T16:34:00Z"
+    },
+    {
+      "acc": "82_RM00152",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 6343.38,
+      "out_amt": 6134.31,
+      "senders": [
+        "85_RS00140"
+      ],
+      "receivers": [
+        "86_RC00141"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 4,
+      "ring_code": "MR-004",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-07T16:50:00Z"
+    },
+    {
+      "acc": "92_RM00117",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 6551.41,
+      "out_amt": 6420.49,
+      "senders": [
+        "87_RS00112"
+      ],
+      "receivers": [
+        "88_RC00113"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 6,
+      "ring_code": "MR-006",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-07T23:49:00Z"
+    },
+    {
+      "acc": "94_RM00119",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 5736.83,
+      "out_amt": 5342.82,
+      "senders": [
+        "87_RS00112"
+      ],
+      "receivers": [
+        "88_RC00113"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 6,
+      "ring_code": "MR-006",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T00:21:00Z"
+    },
+    {
+      "acc": "91_RM00116",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 6742.88,
+      "out_amt": 6524.62,
+      "senders": [
+        "87_RS00112"
+      ],
+      "receivers": [
+        "88_RC00113"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 6,
+      "ring_code": "MR-006",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T00:22:00Z"
+    },
+    {
+      "acc": "92_RM00192",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 5572.29,
+      "out_amt": 5372.38,
+      "senders": [
+        "83_RS00183"
+      ],
+      "receivers": [
+        "84_RC00184"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 7,
+      "ring_code": "MR-007",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T06:40:00Z"
+    },
+    {
+      "acc": "91_RM00131",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 6765.02,
+      "out_amt": 6316.43,
+      "senders": [
+        "85_RS00125"
+      ],
+      "receivers": [
+        "86_RC00126"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 3,
+      "ring_code": "MR-003",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T07:23:00Z"
+    },
+    {
+      "acc": "92_RM00132",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 6920.75,
+      "out_amt": 6475.34,
+      "senders": [
+        "85_RS00125"
+      ],
+      "receivers": [
+        "86_RC00126"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 3,
+      "ring_code": "MR-003",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T07:38:00Z"
+    },
+    {
+      "acc": "82_RM00137",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 6371.03,
+      "out_amt": 6122.88,
+      "senders": [
+        "85_RS00125"
+      ],
+      "receivers": [
+        "86_RC00126"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 3,
+      "ring_code": "MR-003",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T07:38:00Z"
+    },
+    {
+      "acc": "86_RM00171",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 6157.65,
+      "out_amt": 5727.81,
+      "senders": [
+        "82_RS00167"
+      ],
+      "receivers": [
+        "83_RC00168"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 2,
+      "ring_code": "MR-002",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-10T02:58:00Z"
+    },
+    {
+      "acc": "94_RM00149",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 5417.59,
+      "out_amt": 4952.97,
+      "senders": [
+        "85_RS00140"
+      ],
+      "receivers": [
+        "86_RC00141"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 4,
+      "ring_code": "MR-004",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-07T16:41:00Z"
+    },
+    {
+      "acc": "87_RM00157",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 5393.69,
+      "out_amt": 4926.12,
+      "senders": [
+        "84_RS00154"
+      ],
+      "receivers": [
+        "85_RC00155"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 5,
+      "ring_code": "MR-005",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T23:20:00Z"
+    },
+    {
+      "acc": "92_RM00162",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 5587.64,
+      "out_amt": 5145.33,
+      "senders": [
+        "84_RS00154"
+      ],
+      "receivers": [
+        "85_RC00155"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 5,
+      "ring_code": "MR-005",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T23:37:00Z"
+    },
+    {
+      "acc": "90_RM00130",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 6070.95,
+      "out_amt": 5502.63,
+      "senders": [
+        "85_RS00125"
+      ],
+      "receivers": [
+        "86_RC00126"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 3,
+      "ring_code": "MR-003",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T07:29:00Z"
+    },
+    {
+      "acc": "85_RM00110",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 6204.17,
+      "out_amt": 5685.27,
+      "senders": [
+        "87_RS00097"
+      ],
+      "receivers": [
+        "88_RC00098"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 1,
+      "ring_code": "MR-001",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T20:39:00Z"
+    },
+    {
+      "acc": "94_RM00104",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 5987.45,
+      "out_amt": 5499.4,
+      "senders": [
+        "87_RS00097"
+      ],
+      "receivers": [
+        "88_RC00098"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 1,
+      "ring_code": "MR-001",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T20:50:00Z"
+    },
+    {
+      "acc": "93_RM00178",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 7208.38,
+      "out_amt": 6515.25,
+      "senders": [
+        "82_RS00167"
+      ],
+      "receivers": [
+        "83_RC00168"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 2,
+      "ring_code": "MR-002",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-10T02:51:00Z"
+    },
+    {
+      "acc": "88_RM00173",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 5698.44,
+      "out_amt": 5233.28,
+      "senders": [
+        "82_RS00167"
+      ],
+      "receivers": [
+        "83_RC00168"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 2,
+      "ring_code": "MR-002",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-10T03:14:00Z"
+    },
+    {
+      "acc": "85_RM00170",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 6516.1,
+      "out_amt": 5940.76,
+      "senders": [
+        "82_RS00167"
+      ],
+      "receivers": [
+        "83_RC00168"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 2,
+      "ring_code": "MR-002",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-10T03:31:00Z"
+    },
+    {
+      "acc": "88_RM00143",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 4959.73,
+      "out_amt": 4893.63,
+      "senders": [
+        "85_RS00140"
+      ],
+      "receivers": [
+        "86_RC00141"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 4,
+      "ring_code": "MR-004",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-07T17:23:00Z"
+    },
+    {
+      "acc": "94_RM00194",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 4940.84,
+      "out_amt": 4536.31,
+      "senders": [
+        "83_RS00183"
+      ],
+      "receivers": [
+        "84_RC00184"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 7,
+      "ring_code": "MR-007",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T06:40:00Z"
+    },
+    {
+      "acc": "84_RM00139",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 5019.55,
+      "out_amt": 4537.58,
+      "senders": [
+        "85_RS00125"
+      ],
+      "receivers": [
+        "86_RC00126"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 3,
+      "ring_code": "MR-003",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T07:24:00Z"
+    },
+    {
+      "acc": "80_RM00120",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 7240.92,
+      "out_amt": 7132.9,
+      "senders": [
+        "87_RS00112"
+      ],
+      "receivers": [
+        "88_RC00113"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 6,
+      "ring_code": "MR-006",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T00:01:00Z"
+    },
+    {
+      "acc": "90_RM00145",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 6020.57,
+      "out_amt": 5829.83,
+      "senders": [
+        "85_RS00140"
+      ],
+      "receivers": [
+        "86_RC00141"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 4,
+      "ring_code": "MR-004",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-07T17:16:00Z"
+    },
+    {
+      "acc": "91_RM00101",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 6362.52,
+      "out_amt": 6243.74,
+      "senders": [
+        "87_RS00097"
+      ],
+      "receivers": [
+        "88_RC00098"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 1,
+      "ring_code": "MR-001",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T21:15:00Z"
+    },
+    {
+      "acc": "84_RM00109",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 5514.4,
+      "out_amt": 5147.39,
+      "senders": [
+        "87_RS00097"
+      ],
+      "receivers": [
+        "88_RC00098"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 1,
+      "ring_code": "MR-001",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T21:16:00Z"
+    },
+    {
+      "acc": "92_RM00177",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 6054.58,
+      "out_amt": 5622.39,
+      "senders": [
+        "82_RS00167"
+      ],
+      "receivers": [
+        "83_RC00168"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 2,
+      "ring_code": "MR-002",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-10T03:14:00Z"
+    },
+    {
+      "acc": "93_RM00148",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 4210.51,
+      "out_amt": 3965.47,
+      "senders": [
+        "85_RS00140"
+      ],
+      "receivers": [
+        "86_RC00141"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 4,
+      "ring_code": "MR-004",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-07T17:29:00Z"
+    },
+    {
+      "acc": "88_RM00188",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 3948.54,
+      "out_amt": 3900.55,
+      "senders": [
+        "83_RS00183"
+      ],
+      "receivers": [
+        "84_RC00184"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 7,
+      "ring_code": "MR-007",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T06:46:00Z"
+    },
+    {
+      "acc": "88_RM00128",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 4044.58,
+      "out_amt": 3819.51,
+      "senders": [
+        "85_RS00125"
+      ],
+      "receivers": [
+        "86_RC00126"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 3,
+      "ring_code": "MR-003",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T07:34:00Z"
+    },
+    {
+      "acc": "92_RM00102",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 4431.73,
+      "out_amt": 4114.23,
+      "senders": [
+        "87_RS00097"
+      ],
+      "receivers": [
+        "88_RC00098"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 1,
+      "ring_code": "MR-001",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T20:47:00Z"
+    },
+    {
+      "acc": "91_RM00176",
+      "role": "Mule / Intermediary",
+      "risk": 0.9999,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 3938.7,
+      "out_amt": 3641.77,
+      "senders": [
+        "82_RS00167"
+      ],
+      "receivers": [
+        "83_RC00168"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 2,
+      "ring_code": "MR-002",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-10T02:51:00Z"
+    },
+    {
+      "acc": "84_RM00124",
+      "role": "Mule / Intermediary",
+      "risk": 0.9998,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 3699.17,
+      "out_amt": 3519.95,
+      "senders": [
+        "87_RS00112"
+      ],
+      "receivers": [
+        "88_RC00113"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 6,
+      "ring_code": "MR-006",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T00:29:00Z"
+    },
+    {
+      "acc": "81_RM00121",
+      "role": "Mule / Intermediary",
+      "risk": 0.9998,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 3493.6,
+      "out_amt": 3371.61,
+      "senders": [
+        "87_RS00112"
+      ],
+      "receivers": [
+        "88_RC00113"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 6,
+      "ring_code": "MR-006",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T00:43:00Z"
+    },
+    {
+      "acc": "91_RM00191",
+      "role": "Mule / Intermediary",
+      "risk": 0.9998,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 3495.51,
+      "out_amt": 3376.65,
+      "senders": [
+        "83_RS00183"
+      ],
+      "receivers": [
+        "84_RC00184"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 7,
+      "ring_code": "MR-007",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T06:46:00Z"
+    },
+    {
+      "acc": "93_RM00193",
+      "role": "Mule / Intermediary",
+      "risk": 0.9998,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 3882.48,
+      "out_amt": 3554.98,
+      "senders": [
+        "83_RS00183"
+      ],
+      "receivers": [
+        "84_RC00184"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 7,
+      "ring_code": "MR-007",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T06:44:00Z"
+    },
+    {
+      "acc": "81_RM00151",
+      "role": "Mule / Intermediary",
+      "risk": 0.9998,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 3367.1,
+      "out_amt": 3072.18,
+      "senders": [
+        "85_RS00140"
+      ],
+      "receivers": [
+        "86_RC00141"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 4,
+      "ring_code": "MR-004",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-07T17:26:00Z"
+    },
+    {
+      "acc": "83_RM00123",
+      "role": "Mule / Intermediary",
+      "risk": 0.9998,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 3301.32,
+      "out_amt": 3223.28,
+      "senders": [
+        "87_RS00112"
+      ],
+      "receivers": [
+        "88_RC00113"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 6,
+      "ring_code": "MR-006",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T00:39:00Z"
+    },
+    {
+      "acc": "86_RM00186",
+      "role": "Mule / Intermediary",
+      "risk": 0.9998,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 3376.55,
+      "out_amt": 3329.31,
+      "senders": [
+        "83_RS00183"
+      ],
+      "receivers": [
+        "84_RC00184"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 7,
+      "ring_code": "MR-007",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T07:02:00Z"
+    },
+    {
+      "acc": "90_RM00100",
+      "role": "Mule / Intermediary",
+      "risk": 0.9998,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 3639.68,
+      "out_amt": 3486.38,
+      "senders": [
+        "87_RS00097"
+      ],
+      "receivers": [
+        "88_RC00098"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 1,
+      "ring_code": "MR-001",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T20:10:00Z"
+    },
+    {
+      "acc": "93_RM00103",
+      "role": "Mule / Intermediary",
+      "risk": 0.9997,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 3155.81,
+      "out_amt": 3113.24,
+      "senders": [
+        "87_RS00097"
+      ],
+      "receivers": [
+        "88_RC00098"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 1,
+      "ring_code": "MR-001",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T20:14:00Z"
+    },
+    {
+      "acc": "90_RM00190",
+      "role": "Mule / Intermediary",
+      "risk": 0.9997,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 3055.91,
+      "out_amt": 2840.05,
+      "senders": [
+        "83_RS00183"
+      ],
+      "receivers": [
+        "84_RC00184"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 7,
+      "ring_code": "MR-007",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T06:53:00Z"
+    },
+    {
+      "acc": "90_RM00115",
+      "role": "Mule / Intermediary",
+      "risk": 0.9995,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 3216.76,
+      "out_amt": 2979.91,
+      "senders": [
+        "87_RS00112"
+      ],
+      "receivers": [
+        "88_RC00113"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 6,
+      "ring_code": "MR-006",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T00:06:00Z"
+    },
+    {
+      "acc": "88_RM00158",
+      "role": "Mule / Intermediary",
+      "risk": 0.9995,
+      "risk_pct": 99.9,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 2719.95,
+      "out_amt": 2650.19,
+      "senders": [
+        "84_RS00154"
+      ],
+      "receivers": [
+        "85_RC00155"
+      ],
+      "connected_count": 2,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 5,
+      "ring_code": "MR-005",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T23:08:00Z"
+    },
+    {
+      "acc": "86_PT00261",
+      "role": "Collector / Destination",
+      "risk": 0.9992,
+      "risk_pct": 99.9,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 4,
+      "out_cnt": 0,
+      "in_amt": 20196.76,
+      "out_amt": 0.0,
+      "senders": [
+        "85_PT00260"
+      ],
+      "receivers": [],
+      "connected_count": 1,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 10,
+      "ring_code": "MR-010",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T20:07:00Z"
+    },
+    {
+      "acc": "91_PT00251",
+      "role": "Collector / Destination",
+      "risk": 0.9992,
+      "risk_pct": 99.9,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 4,
+      "out_cnt": 0,
+      "in_amt": 24217.25,
+      "out_amt": 0.0,
+      "senders": [
+        "90_PT00250"
+      ],
+      "receivers": [],
+      "connected_count": 1,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 8,
+      "ring_code": "MR-008",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T03:00:00Z"
+    },
+    {
+      "acc": "81_PT00271",
+      "role": "Collector / Destination",
+      "risk": 0.9992,
+      "risk_pct": 99.9,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 4,
+      "out_cnt": 0,
+      "in_amt": 23804.54,
+      "out_amt": 0.0,
+      "senders": [
+        "80_PT00270"
+      ],
+      "receivers": [],
+      "connected_count": 1,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 9,
+      "ring_code": "MR-009",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T16:22:00Z"
+    },
+    {
+      "acc": "83_RS00183",
+      "role": "Source Account",
+      "risk": 0.9991,
+      "risk_pct": 99.9,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 0,
+      "out_cnt": 9,
+      "in_amt": 0.0,
+      "out_amt": 45665.71,
+      "senders": [],
+      "receivers": [
+        "86_RM00186",
+        "87_RM00187",
+        "88_RM00188",
+        "89_RM00189",
+        "90_RM00190",
+        "91_RM00191",
+        "92_RM00192",
+        "93_RM00193",
+        "94_RM00194"
+      ],
+      "connected_count": 9,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 7,
+      "ring_code": "MR-007",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T07:07:00Z"
+    },
+    {
+      "acc": "87_RS00112",
+      "role": "Source Account",
+      "risk": 0.9991,
+      "risk_pct": 99.9,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 0,
+      "out_cnt": 10,
+      "in_amt": 0.0,
+      "out_amt": 54628.54,
+      "senders": [],
+      "receivers": [
+        "80_RM00120",
+        "81_RM00121",
+        "82_RM00122",
+        "83_RM00123",
+        "84_RM00124",
+        "90_RM00115",
+        "91_RM00116",
+        "92_RM00117",
+        "93_RM00118",
+        "94_RM00119"
+      ],
+      "connected_count": 10,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 6,
+      "ring_code": "MR-006",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T00:23:00Z"
+    },
+    {
+      "acc": "84_RS00154",
+      "role": "Source Account",
+      "risk": 0.9991,
+      "risk_pct": 99.9,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 0,
+      "out_cnt": 10,
+      "in_amt": 0.0,
+      "out_amt": 71762.2,
+      "senders": [],
+      "receivers": [
+        "80_RM00165",
+        "81_RM00166",
+        "87_RM00157",
+        "88_RM00158",
+        "89_RM00159",
+        "90_RM00160",
+        "91_RM00161",
+        "92_RM00162",
+        "93_RM00163",
+        "94_RM00164"
+      ],
+      "connected_count": 10,
+      "max_hops": 3,
+      "reasons": [
+        "Sent to 10 distinct accounts on 2022-09-08"
+      ],
+      "ring_id": 5,
+      "ring_code": "MR-005",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T23:12:00Z"
+    },
+    {
+      "acc": "87_RX00142",
+      "role": "Collector / Destination",
+      "risk": 0.9988,
+      "risk_pct": 99.9,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 0,
+      "in_amt": 58963.75,
+      "out_amt": 0.0,
+      "senders": [
+        "86_RC00141"
+      ],
+      "receivers": [],
+      "connected_count": 1,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 4,
+      "ring_code": "MR-004",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-07T17:44:00Z"
+    },
+    {
+      "acc": "89_RX00114",
+      "role": "Collector / Destination",
+      "risk": 0.9988,
+      "risk_pct": 99.9,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 0,
+      "in_amt": 46773.19,
+      "out_amt": 0.0,
+      "senders": [
+        "88_RC00113"
+      ],
+      "receivers": [],
+      "connected_count": 1,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 6,
+      "ring_code": "MR-006",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T00:58:00Z"
+    },
+    {
+      "acc": "85_RX00185",
+      "role": "Collector / Destination",
+      "risk": 0.9988,
+      "risk_pct": 99.9,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 0,
+      "in_amt": 38880.34,
+      "out_amt": 0.0,
+      "senders": [
+        "84_RC00184"
+      ],
+      "receivers": [],
+      "connected_count": 1,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 7,
+      "ring_code": "MR-007",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T07:46:00Z"
+    },
+    {
+      "acc": "86_RX00156",
+      "role": "Collector / Destination",
+      "risk": 0.9988,
+      "risk_pct": 99.9,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 0,
+      "in_amt": 61344.91,
+      "out_amt": 0.0,
+      "senders": [
+        "85_RC00155"
+      ],
+      "receivers": [],
+      "connected_count": 1,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 5,
+      "ring_code": "MR-005",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T23:52:00Z"
+    },
+    {
+      "acc": "87_RX00127",
+      "role": "Collector / Destination",
+      "risk": 0.9988,
+      "risk_pct": 99.9,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 0,
+      "in_amt": 70413.83,
+      "out_amt": 0.0,
+      "senders": [
+        "86_RC00126"
+      ],
+      "receivers": [],
+      "connected_count": 1,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 3,
+      "ring_code": "MR-003",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T08:05:00Z"
+    },
+    {
+      "acc": "89_RX00099",
+      "role": "Collector / Destination",
+      "risk": 0.9988,
+      "risk_pct": 99.9,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 0,
+      "in_amt": 65874.46,
+      "out_amt": 0.0,
+      "senders": [
+        "88_RC00098"
+      ],
+      "receivers": [],
+      "connected_count": 1,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 1,
+      "ring_code": "MR-001",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T21:31:00Z"
+    },
+    {
+      "acc": "84_RX00169",
+      "role": "Collector / Destination",
+      "risk": 0.9988,
+      "risk_pct": 99.9,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 0,
+      "in_amt": 69930.45,
+      "out_amt": 0.0,
+      "senders": [
+        "83_RC00168"
+      ],
+      "receivers": [],
+      "connected_count": 1,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 2,
+      "ring_code": "MR-002",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-10T03:46:00Z"
+    },
+    {
+      "acc": "85_RS00140",
+      "role": "Source Account",
+      "risk": 0.9987,
+      "risk_pct": 99.9,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 0,
+      "out_cnt": 11,
+      "in_amt": 0.0,
+      "out_amt": 69287.85,
+      "senders": [],
+      "receivers": [
+        "80_RM00150",
+        "81_RM00151",
+        "82_RM00152",
+        "83_RM00153",
+        "88_RM00143",
+        "89_RM00144",
+        "90_RM00145",
+        "91_RM00146",
+        "92_RM00147",
+        "93_RM00148"
+      ],
+      "connected_count": 10,
+      "max_hops": 3,
+      "reasons": [
+        "Sent to 11 distinct accounts on 2022-09-07"
+      ],
+      "ring_id": 4,
+      "ring_code": "MR-004",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-07T17:11:00Z"
+    },
+    {
+      "acc": "85_RS00125",
+      "role": "Source Account",
+      "risk": 0.9987,
+      "risk_pct": 99.9,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 0,
+      "out_cnt": 12,
+      "in_amt": 0.0,
+      "out_amt": 82687.59,
+      "senders": [],
+      "receivers": [
+        "80_RM00135",
+        "81_RM00136",
+        "82_RM00137",
+        "83_RM00138",
+        "84_RM00139",
+        "88_RM00128",
+        "89_RM00129",
+        "90_RM00130",
+        "91_RM00131",
+        "92_RM00132"
+      ],
+      "connected_count": 10,
+      "max_hops": 3,
+      "reasons": [
+        "Sent to 12 distinct accounts on 2022-09-09"
+      ],
+      "ring_id": 3,
+      "ring_code": "MR-003",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T07:37:00Z"
+    },
+    {
+      "acc": "87_RS00097",
+      "role": "Source Account",
+      "risk": 0.9987,
+      "risk_pct": 99.9,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 0,
+      "out_cnt": 12,
+      "in_amt": 0.0,
+      "out_amt": 77267.7,
+      "senders": [],
+      "receivers": [
+        "80_RM00105",
+        "81_RM00106",
+        "82_RM00107",
+        "83_RM00108",
+        "84_RM00109",
+        "85_RM00110",
+        "86_RM00111",
+        "90_RM00100",
+        "91_RM00101",
+        "92_RM00102"
+      ],
+      "connected_count": 10,
+      "max_hops": 3,
+      "reasons": [
+        "Sent to 12 distinct accounts on 2022-09-09"
+      ],
+      "ring_id": 1,
+      "ring_code": "MR-001",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T20:53:00Z"
+    },
+    {
+      "acc": "87_PT00247",
+      "role": "Source Account",
+      "risk": 0.9987,
+      "risk_pct": 99.9,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 0,
+      "out_cnt": 4,
+      "in_amt": 0.0,
+      "out_amt": 26534.42,
+      "senders": [],
+      "receivers": [
+        "88_PT00248"
+      ],
+      "connected_count": 1,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 8,
+      "ring_code": "MR-008",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T02:24:00Z"
+    },
+    {
+      "acc": "92_PT00267",
+      "role": "Source Account",
+      "risk": 0.9987,
+      "risk_pct": 99.9,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 0,
+      "out_cnt": 4,
+      "in_amt": 0.0,
+      "out_amt": 26082.23,
+      "senders": [],
+      "receivers": [
+        "93_PT00268"
+      ],
+      "connected_count": 1,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 9,
+      "ring_code": "MR-009",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-09T15:46:00Z"
+    },
+    {
+      "acc": "82_RS00167",
+      "role": "Source Account",
+      "risk": 0.9977,
+      "risk_pct": 99.8,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 0,
+      "out_cnt": 13,
+      "in_amt": 0.0,
+      "out_amt": 82393.47,
+      "senders": [],
+      "receivers": [
+        "80_RM00180",
+        "81_RM00181",
+        "82_RM00182",
+        "85_RM00170",
+        "86_RM00171",
+        "87_RM00172",
+        "88_RM00173",
+        "89_RM00174",
+        "90_RM00175",
+        "91_RM00176"
+      ],
+      "connected_count": 10,
+      "max_hops": 3,
+      "reasons": [
+        "Sent to 13 distinct accounts on 2022-09-10"
+      ],
+      "ring_id": 2,
+      "ring_code": "MR-002",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-10T03:15:00Z"
+    },
+    {
+      "acc": "82_PT00257",
+      "role": "Source Account",
+      "risk": 0.9973,
+      "risk_pct": 99.7,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 0,
+      "out_cnt": 4,
+      "in_amt": 0.0,
+      "out_amt": 22129.24,
+      "senders": [],
+      "receivers": [
+        "83_PT00258"
+      ],
+      "connected_count": 1,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 10,
+      "ring_code": "MR-010",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T19:31:00Z"
+    },
+    {
+      "acc": "91_PT00266",
+      "role": "Collector / Destination",
+      "risk": 0.9964,
+      "risk_pct": 99.6,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 4,
+      "out_cnt": 0,
+      "in_amt": 16223.02,
+      "out_amt": 0.0,
+      "senders": [
+        "90_PT00265"
+      ],
+      "receivers": [],
+      "connected_count": 1,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 11,
+      "ring_code": "MR-011",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-07T19:19:00Z"
+    },
+    {
+      "acc": "81_PT00256",
+      "role": "Collector / Destination",
+      "risk": 0.9964,
+      "risk_pct": 99.6,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 4,
+      "out_cnt": 0,
+      "in_amt": 15887.67,
+      "out_amt": 0.0,
+      "senders": [
+        "80_PT00255"
+      ],
+      "receivers": [],
+      "connected_count": 1,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 12,
+      "ring_code": "MR-012",
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T13:25:00Z"
+    },
+    {
+      "acc": "48_N00415",
+      "role": "Mule / Intermediary",
+      "risk": 0.8797,
+      "risk_pct": 88.0,
+      "band": "High",
+      "priority": "HIGH",
+      "in_cnt": 1,
+      "out_cnt": 1,
+      "in_amt": 5010.51,
+      "out_amt": 677.76,
+      "senders": [
+        "43_N00672"
+      ],
+      "receivers": [
+        "13_N02863"
+      ],
+      "connected_count": 2,
+      "max_hops": 1,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": null,
+      "ring_code": null,
+      "detection_status": "Flagged",
+      "last_ts": "2022-09-08T08:27:00Z"
+    }
+  ],
+  "ai_summary": "During the live transaction stream analysis, the system examined 4,586 account(s) and identified 134 account(s) (4,452 non-suspicious) with potentially suspicious transaction behaviour totaling $2,628,028.58 in linked transfers across 18 detected potential mule ring(s).\n\nNetwork role analysis indicates money moved through source account(s) 83_RS00183, 87_RS00112, 84_RS00154, 85_RS00140, 85_RS00125, connecting into intermediary mule account(s) 80_CY00210, 81_CY00211, 82_CY00212, 83_CY00213, 84_CY00214, connecting into collector/destination account(s) 86_RC00141, 88_RC00113, 84_RC00184, 85_RC00155, 86_RC00126.\n\nTop flagged account 80_CY00210 received $16,527.55 across 3 incoming transfer(s) and transferred $17,209.02 across 3 outgoing transfer(s) across up to 3 hop(s). The system assigned this account a risk score of 100/100 (status: Flagged).\n\nPrimary detection driver for 80_CY00210: Involved in 1 directed 3-hop cycle(s) within 6 hours (80_CY00210 -> 81_CY00211 -> 82_CY00212 -> 80_CY00210).\n\nPlain-language guide: Fan-in means several accounts are sending money into one account. Fan-out means one account is distributing money out to several accounts. Multiple hops means money is passing through several intermediary accounts before reaching a collector or destination.\n\nRecommended next steps: Review each flagged account's incoming senders, outgoing receivers, and hop timeline; generate a freeze recommendation for supervisor approval where evidence warrants a hold; and archive the generated PDF/CSV evidence dossier before taking enforcement action.",
+  "primary_ring_report": {
+    "report_id": "MGR-001-87D7AF",
+    "ring_code": "MR-001",
+    "ring": {
+      "accounts": [
+        "80_RM00105",
+        "81_RM00106",
+        "82_RM00107",
+        "83_RM00108",
+        "84_RM00109",
+        "85_RM00110",
+        "86_RM00111",
+        "87_RS00097",
+        "88_RC00098",
+        "89_RX00099",
+        "90_RM00100",
+        "91_RM00101",
+        "92_RM00102",
+        "93_RM00103",
+        "94_RM00104"
+      ],
+      "size": 15,
+      "risk_sum": 14.9961,
+      "risk_mean": 0.9997,
+      "amount": 216336.02,
+      "shape": "fan-out/fan-in",
+      "summary": "Fan-out/fan-in cluster of 15 accounts transferring $216,336.02 internally (mean risk 1.00).",
+      "ground_truth_share": 1.0,
+      "ring_key": "87d7afc6e0587cc7",
+      "id": 1
+    },
+    "overall_risk": 0.9997,
+    "overall_risk_pct": 100.0,
+    "risk_category": "High",
+    "priority": "CRITICAL",
+    "threshold": 0.7,
+    "tx_count": 25,
+    "first_ts": "2022-09-09T19:59:00Z",
+    "last_ts": "2022-09-09T21:31:00Z",
+    "hop_count": 3,
+    "investigation_status": "open",
+    "account_breakdown": [
+      {
+        "acc": "81_RM00106",
+        "in_cnt": 1,
+        "out_cnt": 1,
+        "in_amt": 8894.43,
+        "out_amt": 8727.12,
+        "net_retained": 167.31,
+        "risk": 1.0,
+        "risk_pct": 100.0,
+        "band": "High",
+        "status": "Flagged",
+        "inferred_role": "Mule / Intermediary",
+        "role_code": "mule",
+        "rule_hits": 0
+      },
+      {
+        "acc": "83_RM00108",
+        "in_cnt": 1,
+        "out_cnt": 1,
+        "in_amt": 8621.11,
+        "out_amt": 8322.69,
+        "net_retained": 298.42,
+        "risk": 1.0,
+        "risk_pct": 100.0,
+        "band": "High",
+        "status": "Flagged",
+        "inferred_role": "Mule / Intermediary",
+        "role_code": "mule",
+        "rule_hits": 0
+      },
+      {
+        "acc": "88_RC00098",
+        "in_cnt": 12,
+        "out_cnt": 1,
+        "in_amt": 73193.86,
+        "out_amt": 65874.46,
+        "net_retained": 7319.4,
+        "risk": 1.0,
+        "risk_pct": 100.0,
+        "band": "High",
+        "status": "Flagged",
+        "inferred_role": "Collector / Consolidator",
+        "role_code": "collector",
+        "rule_hits": 2
+      },
+      {
+        "acc": "80_RM00105",
+        "in_cnt": 1,
+        "out_cnt": 1,
+        "in_amt": 8000.0,
+        "out_amt": 7256.49,
+        "net_retained": 743.51,
+        "risk": 0.9999,
+        "risk_pct": 100.0,
+        "band": "High",
+        "status": "Flagged",
+        "inferred_role": "Mule / Intermediary",
+        "role_code": "mule",
+        "rule_hits": 0
+      },
+      {
+        "acc": "82_RM00107",
+        "in_cnt": 1,
+        "out_cnt": 1,
+        "in_amt": 8656.59,
+        "out_amt": 8317.57,
+        "net_retained": 339.02,
+        "risk": 0.9999,
+        "risk_pct": 100.0,
+        "band": "High",
+        "status": "Flagged",
+        "inferred_role": "Mule / Intermediary",
+        "role_code": "mule",
+        "rule_hits": 0
+      },
+      {
+        "acc": "84_RM00109",
+        "in_cnt": 1,
+        "out_cnt": 1,
+        "in_amt": 5514.4,
+        "out_amt": 5147.39,
+        "net_retained": 367.01,
+        "risk": 0.9999,
+        "risk_pct": 100.0,
+        "band": "High",
+        "status": "Flagged",
+        "inferred_role": "Mule / Intermediary",
+        "role_code": "mule",
+        "rule_hits": 0
+      },
+      {
+        "acc": "85_RM00110",
+        "in_cnt": 1,
+        "out_cnt": 1,
+        "in_amt": 6204.17,
+        "out_amt": 5685.27,
+        "net_retained": 518.9,
+        "risk": 0.9999,
+        "risk_pct": 100.0,
+        "band": "High",
+        "status": "Flagged",
+        "inferred_role": "Mule / Intermediary",
+        "role_code": "mule",
+        "rule_hits": 0
+      },
+      {
+        "acc": "86_RM00111",
+        "in_cnt": 1,
+        "out_cnt": 1,
+        "in_amt": 7799.81,
+        "out_amt": 7280.34,
+        "net_retained": 519.47,
+        "risk": 0.9999,
+        "risk_pct": 100.0,
+        "band": "High",
+        "status": "Flagged",
+        "inferred_role": "Mule / Intermediary",
+        "role_code": "mule",
+        "rule_hits": 0
+      },
+      {
+        "acc": "91_RM00101",
+        "in_cnt": 1,
+        "out_cnt": 1,
+        "in_amt": 6362.52,
+        "out_amt": 6243.74,
+        "net_retained": 118.78,
+        "risk": 0.9999,
+        "risk_pct": 100.0,
+        "band": "High",
+        "status": "Flagged",
+        "inferred_role": "Mule / Intermediary",
+        "role_code": "mule",
+        "rule_hits": 0
+      },
+      {
+        "acc": "92_RM00102",
+        "in_cnt": 1,
+        "out_cnt": 1,
+        "in_amt": 4431.73,
+        "out_amt": 4114.23,
+        "net_retained": 317.5,
+        "risk": 0.9999,
+        "risk_pct": 100.0,
+        "band": "High",
+        "status": "Flagged",
+        "inferred_role": "Mule / Intermediary",
+        "role_code": "mule",
+        "rule_hits": 0
+      },
+      {
+        "acc": "94_RM00104",
+        "in_cnt": 1,
+        "out_cnt": 1,
+        "in_amt": 5987.45,
+        "out_amt": 5499.4,
+        "net_retained": 488.05,
+        "risk": 0.9999,
+        "risk_pct": 100.0,
+        "band": "High",
+        "status": "Flagged",
+        "inferred_role": "Mule / Intermediary",
+        "role_code": "mule",
+        "rule_hits": 0
+      },
+      {
+        "acc": "90_RM00100",
+        "in_cnt": 1,
+        "out_cnt": 1,
+        "in_amt": 3639.68,
+        "out_amt": 3486.38,
+        "net_retained": 153.3,
+        "risk": 0.9998,
+        "risk_pct": 100.0,
+        "band": "High",
+        "status": "Flagged",
+        "inferred_role": "Mule / Intermediary",
+        "role_code": "mule",
+        "rule_hits": 0
+      },
+      {
+        "acc": "93_RM00103",
+        "in_cnt": 1,
+        "out_cnt": 1,
+        "in_amt": 3155.81,
+        "out_amt": 3113.24,
+        "net_retained": 42.57,
+        "risk": 0.9997,
+        "risk_pct": 100.0,
+        "band": "High",
+        "status": "Flagged",
+        "inferred_role": "Mule / Intermediary",
+        "role_code": "mule",
+        "rule_hits": 0
+      },
+      {
+        "acc": "89_RX00099",
+        "in_cnt": 1,
+        "out_cnt": 0,
+        "in_amt": 65874.46,
+        "out_amt": 0.0,
+        "net_retained": 65874.46,
+        "risk": 0.9988,
+        "risk_pct": 99.9,
+        "band": "High",
+        "status": "Flagged",
+        "inferred_role": "Collector / Destination",
+        "role_code": "collector",
+        "rule_hits": 0
+      },
+      {
+        "acc": "87_RS00097",
+        "in_cnt": 0,
+        "out_cnt": 12,
+        "in_amt": 0.0,
+        "out_amt": 77267.7,
+        "net_retained": -77267.7,
+        "risk": 0.9987,
+        "risk_pct": 99.9,
+        "band": "High",
+        "status": "Flagged",
+        "inferred_role": "Source Account",
+        "role_code": "source",
+        "rule_hits": 1
+      }
+    ],
+    "transactions": [
+      {
+        "tx_id": 40463,
+        "edge_id": "e:40463:1",
+        "ts": "2022-09-09T19:59:00Z",
+        "src": "87_RS00097",
+        "dst": "90_RM00100",
+        "amt": 3639.68,
+        "fmt": "Wire",
+        "hop": 1
+      },
+      {
+        "tx_id": 40474,
+        "edge_id": "e:40474:2",
+        "ts": "2022-09-09T20:02:00Z",
+        "src": "87_RS00097",
+        "dst": "93_RM00103",
+        "amt": 3155.81,
+        "fmt": "Wire",
+        "hop": 1
+      },
+      {
+        "tx_id": 40497,
+        "edge_id": "e:40497:3",
+        "ts": "2022-09-09T20:10:00Z",
+        "src": "90_RM00100",
+        "dst": "88_RC00098",
+        "amt": 3486.38,
+        "fmt": "ACH",
+        "hop": 2
+      },
+      {
+        "tx_id": 40513,
+        "edge_id": "e:40513:4",
+        "ts": "2022-09-09T20:14:00Z",
+        "src": "93_RM00103",
+        "dst": "88_RC00098",
+        "amt": 3113.24,
+        "fmt": "ACH",
+        "hop": 2
+      },
+      {
+        "tx_id": 40525,
+        "edge_id": "e:40525:5",
+        "ts": "2022-09-09T20:19:00Z",
+        "src": "87_RS00097",
+        "dst": "81_RM00106",
+        "amt": 8894.43,
+        "fmt": "Wire",
+        "hop": 1
+      },
+      {
+        "tx_id": 40536,
+        "edge_id": "e:40536:6",
+        "ts": "2022-09-09T20:23:00Z",
+        "src": "87_RS00097",
+        "dst": "83_RM00108",
+        "amt": 8621.11,
+        "fmt": "Wire",
+        "hop": 1
+      },
+      {
+        "tx_id": 40549,
+        "edge_id": "e:40549:7",
+        "ts": "2022-09-09T20:26:00Z",
+        "src": "83_RM00108",
+        "dst": "88_RC00098",
+        "amt": 8322.69,
+        "fmt": "ACH",
+        "hop": 2
+      },
+      {
+        "tx_id": 40550,
+        "edge_id": "e:40550:8",
+        "ts": "2022-09-09T20:26:00Z",
+        "src": "87_RS00097",
+        "dst": "85_RM00110",
+        "amt": 6204.17,
+        "fmt": "Wire",
+        "hop": 1
+      },
+      {
+        "tx_id": 40564,
+        "edge_id": "e:40564:9",
+        "ts": "2022-09-09T20:30:00Z",
+        "src": "87_RS00097",
+        "dst": "94_RM00104",
+        "amt": 5987.45,
+        "fmt": "Wire",
+        "hop": 1
+      },
+      {
+        "tx_id": 40593,
+        "edge_id": "e:40593:10",
+        "ts": "2022-09-09T20:36:00Z",
+        "src": "81_RM00106",
+        "dst": "88_RC00098",
+        "amt": 8727.12,
+        "fmt": "ACH",
+        "hop": 2
+      },
+      {
+        "tx_id": 40603,
+        "edge_id": "e:40603:11",
+        "ts": "2022-09-09T20:39:00Z",
+        "src": "85_RM00110",
+        "dst": "88_RC00098",
+        "amt": 5685.27,
+        "fmt": "ACH",
+        "hop": 2
+      },
+      {
+        "tx_id": 40609,
+        "edge_id": "e:40609:12",
+        "ts": "2022-09-09T20:40:00Z",
+        "src": "87_RS00097",
+        "dst": "92_RM00102",
+        "amt": 4431.73,
+        "fmt": "Wire",
+        "hop": 1
+      },
+      {
+        "tx_id": 40624,
+        "edge_id": "e:40624:13",
+        "ts": "2022-09-09T20:45:00Z",
+        "src": "87_RS00097",
+        "dst": "80_RM00105",
+        "amt": 8000.0,
+        "fmt": "Wire",
+        "hop": 1
+      },
+      {
+        "tx_id": 40628,
+        "edge_id": "e:40628:14",
+        "ts": "2022-09-09T20:46:00Z",
+        "src": "87_RS00097",
+        "dst": "82_RM00107",
+        "amt": 8656.59,
+        "fmt": "Wire",
+        "hop": 1
+      },
+      {
+        "tx_id": 40634,
+        "edge_id": "e:40634:15",
+        "ts": "2022-09-09T20:47:00Z",
+        "src": "92_RM00102",
+        "dst": "88_RC00098",
+        "amt": 4114.23,
+        "fmt": "ACH",
+        "hop": 2
+      },
+      {
+        "tx_id": 40643,
+        "edge_id": "e:40643:16",
+        "ts": "2022-09-09T20:50:00Z",
+        "src": "94_RM00104",
+        "dst": "88_RC00098",
+        "amt": 5499.4,
+        "fmt": "ACH",
+        "hop": 2
+      },
+      {
+        "tx_id": 40648,
+        "edge_id": "e:40648:17",
+        "ts": "2022-09-09T20:51:00Z",
+        "src": "87_RS00097",
+        "dst": "84_RM00109",
+        "amt": 5514.4,
+        "fmt": "Wire",
+        "hop": 1
+      },
+      {
+        "tx_id": 40649,
+        "edge_id": "e:40649:18",
+        "ts": "2022-09-09T20:51:00Z",
+        "src": "87_RS00097",
+        "dst": "86_RM00111",
+        "amt": 7799.81,
+        "fmt": "Wire",
+        "hop": 1
+      },
+      {
+        "tx_id": 40652,
+        "edge_id": "e:40652:19",
+        "ts": "2022-09-09T20:53:00Z",
+        "src": "87_RS00097",
+        "dst": "91_RM00101",
+        "amt": 6362.52,
+        "fmt": "Wire",
+        "hop": 1
+      },
+      {
+        "tx_id": 40684,
+        "edge_id": "e:40684:20",
+        "ts": "2022-09-09T21:04:00Z",
+        "src": "80_RM00105",
+        "dst": "88_RC00098",
+        "amt": 7256.49,
+        "fmt": "ACH",
+        "hop": 2
+      },
+      {
+        "tx_id": 40710,
+        "edge_id": "e:40710:21",
+        "ts": "2022-09-09T21:11:00Z",
+        "src": "82_RM00107",
+        "dst": "88_RC00098",
+        "amt": 8317.57,
+        "fmt": "ACH",
+        "hop": 2
+      },
+      {
+        "tx_id": 40711,
+        "edge_id": "e:40711:22",
+        "ts": "2022-09-09T21:11:00Z",
+        "src": "86_RM00111",
+        "dst": "88_RC00098",
+        "amt": 7280.34,
+        "fmt": "ACH",
+        "hop": 2
+      },
+      {
+        "tx_id": 40721,
+        "edge_id": "e:40721:23",
+        "ts": "2022-09-09T21:15:00Z",
+        "src": "91_RM00101",
+        "dst": "88_RC00098",
+        "amt": 6243.74,
+        "fmt": "ACH",
+        "hop": 2
+      },
+      {
+        "tx_id": 40725,
+        "edge_id": "e:40725:24",
+        "ts": "2022-09-09T21:16:00Z",
+        "src": "84_RM00109",
+        "dst": "88_RC00098",
+        "amt": 5147.39,
+        "fmt": "ACH",
+        "hop": 2
+      },
+      {
+        "tx_id": 40768,
+        "edge_id": "e:40768:25",
+        "ts": "2022-09-09T21:31:00Z",
+        "src": "88_RC00098",
+        "dst": "89_RX00099",
+        "amt": 65874.46,
+        "fmt": "Cash",
+        "hop": 3
+      }
+    ],
+    "hops": [
+      {
+        "hop": 1,
+        "label": "Hop 1: Source account(s) dispatch funds across 12 transfer(s) to 12 recipient(s).",
+        "tx_count": 12,
+        "amount_moved": 77267.7,
+        "cumulative_amount": 77267.7,
+        "active_accounts": [
+          "80_RM00105",
+          "81_RM00106",
+          "82_RM00107",
+          "83_RM00108",
+          "84_RM00109",
+          "85_RM00110",
+          "86_RM00111",
+          "87_RS00097",
+          "90_RM00100",
+          "91_RM00101",
+          "92_RM00102",
+          "93_RM00103",
+          "94_RM00104"
+        ],
+        "accounts_up_to_hop": [
+          "80_RM00105",
+          "81_RM00106",
+          "82_RM00107",
+          "83_RM00108",
+          "84_RM00109",
+          "85_RM00110",
+          "86_RM00111",
+          "87_RS00097",
+          "90_RM00100",
+          "91_RM00101",
+          "92_RM00102",
+          "93_RM00103",
+          "94_RM00104"
+        ],
+        "accounts_up_to_hop_count": 13,
+        "edge_ids_at_hop": [
+          "e:40463:1",
+          "e:40474:2",
+          "e:40525:5",
+          "e:40536:6",
+          "e:40550:8",
+          "e:40564:9",
+          "e:40609:12",
+          "e:40624:13",
+          "e:40628:14",
+          "e:40648:17",
+          "e:40649:18",
+          "e:40652:19"
+        ],
+        "edge_ids_up_to_hop": [
+          "e:40463:1",
+          "e:40474:2",
+          "e:40525:5",
+          "e:40536:6",
+          "e:40550:8",
+          "e:40564:9",
+          "e:40609:12",
+          "e:40624:13",
+          "e:40628:14",
+          "e:40648:17",
+          "e:40649:18",
+          "e:40652:19"
+        ],
+        "edges": [
+          {
+            "tx_id": 40463,
+            "edge_id": "e:40463:1",
+            "ts": "2022-09-09T19:59:00Z",
+            "src": "87_RS00097",
+            "dst": "90_RM00100",
+            "amt": 3639.68,
+            "fmt": "Wire",
+            "hop": 1
+          },
+          {
+            "tx_id": 40474,
+            "edge_id": "e:40474:2",
+            "ts": "2022-09-09T20:02:00Z",
+            "src": "87_RS00097",
+            "dst": "93_RM00103",
+            "amt": 3155.81,
+            "fmt": "Wire",
+            "hop": 1
+          },
+          {
+            "tx_id": 40525,
+            "edge_id": "e:40525:5",
+            "ts": "2022-09-09T20:19:00Z",
+            "src": "87_RS00097",
+            "dst": "81_RM00106",
+            "amt": 8894.43,
+            "fmt": "Wire",
+            "hop": 1
+          },
+          {
+            "tx_id": 40536,
+            "edge_id": "e:40536:6",
+            "ts": "2022-09-09T20:23:00Z",
+            "src": "87_RS00097",
+            "dst": "83_RM00108",
+            "amt": 8621.11,
+            "fmt": "Wire",
+            "hop": 1
+          },
+          {
+            "tx_id": 40550,
+            "edge_id": "e:40550:8",
+            "ts": "2022-09-09T20:26:00Z",
+            "src": "87_RS00097",
+            "dst": "85_RM00110",
+            "amt": 6204.17,
+            "fmt": "Wire",
+            "hop": 1
+          },
+          {
+            "tx_id": 40564,
+            "edge_id": "e:40564:9",
+            "ts": "2022-09-09T20:30:00Z",
+            "src": "87_RS00097",
+            "dst": "94_RM00104",
+            "amt": 5987.45,
+            "fmt": "Wire",
+            "hop": 1
+          },
+          {
+            "tx_id": 40609,
+            "edge_id": "e:40609:12",
+            "ts": "2022-09-09T20:40:00Z",
+            "src": "87_RS00097",
+            "dst": "92_RM00102",
+            "amt": 4431.73,
+            "fmt": "Wire",
+            "hop": 1
+          },
+          {
+            "tx_id": 40624,
+            "edge_id": "e:40624:13",
+            "ts": "2022-09-09T20:45:00Z",
+            "src": "87_RS00097",
+            "dst": "80_RM00105",
+            "amt": 8000.0,
+            "fmt": "Wire",
+            "hop": 1
+          },
+          {
+            "tx_id": 40628,
+            "edge_id": "e:40628:14",
+            "ts": "2022-09-09T20:46:00Z",
+            "src": "87_RS00097",
+            "dst": "82_RM00107",
+            "amt": 8656.59,
+            "fmt": "Wire",
+            "hop": 1
+          },
+          {
+            "tx_id": 40648,
+            "edge_id": "e:40648:17",
+            "ts": "2022-09-09T20:51:00Z",
+            "src": "87_RS00097",
+            "dst": "84_RM00109",
+            "amt": 5514.4,
+            "fmt": "Wire",
+            "hop": 1
+          },
+          {
+            "tx_id": 40649,
+            "edge_id": "e:40649:18",
+            "ts": "2022-09-09T20:51:00Z",
+            "src": "87_RS00097",
+            "dst": "86_RM00111",
+            "amt": 7799.81,
+            "fmt": "Wire",
+            "hop": 1
+          },
+          {
+            "tx_id": 40652,
+            "edge_id": "e:40652:19",
+            "ts": "2022-09-09T20:53:00Z",
+            "src": "87_RS00097",
+            "dst": "91_RM00101",
+            "amt": 6362.52,
+            "fmt": "Wire",
+            "hop": 1
+          }
+        ],
+        "cumulative_flows": {
+          "80_RM00105": {
+            "in_cnt": 1,
+            "out_cnt": 0,
+            "in_amt": 8000.0,
+            "out_amt": 0.0
+          },
+          "81_RM00106": {
+            "in_cnt": 1,
+            "out_cnt": 0,
+            "in_amt": 8894.43,
+            "out_amt": 0.0
+          },
+          "82_RM00107": {
+            "in_cnt": 1,
+            "out_cnt": 0,
+            "in_amt": 8656.59,
+            "out_amt": 0.0
+          },
+          "83_RM00108": {
+            "in_cnt": 1,
+            "out_cnt": 0,
+            "in_amt": 8621.11,
+            "out_amt": 0.0
+          },
+          "84_RM00109": {
+            "in_cnt": 1,
+            "out_cnt": 0,
+            "in_amt": 5514.4,
+            "out_amt": 0.0
+          },
+          "85_RM00110": {
+            "in_cnt": 1,
+            "out_cnt": 0,
+            "in_amt": 6204.17,
+            "out_amt": 0.0
+          },
+          "86_RM00111": {
+            "in_cnt": 1,
+            "out_cnt": 0,
+            "in_amt": 7799.81,
+            "out_amt": 0.0
+          },
+          "87_RS00097": {
+            "in_cnt": 0,
+            "out_cnt": 12,
+            "in_amt": 0.0,
+            "out_amt": 77267.7
+          },
+          "88_RC00098": {
+            "in_cnt": 0,
+            "out_cnt": 0,
+            "in_amt": 0.0,
+            "out_amt": 0.0
+          },
+          "89_RX00099": {
+            "in_cnt": 0,
+            "out_cnt": 0,
+            "in_amt": 0.0,
+            "out_amt": 0.0
+          },
+          "90_RM00100": {
+            "in_cnt": 1,
+            "out_cnt": 0,
+            "in_amt": 3639.68,
+            "out_amt": 0.0
+          },
+          "91_RM00101": {
+            "in_cnt": 1,
+            "out_cnt": 0,
+            "in_amt": 6362.52,
+            "out_amt": 0.0
+          },
+          "92_RM00102": {
+            "in_cnt": 1,
+            "out_cnt": 0,
+            "in_amt": 4431.73,
+            "out_amt": 0.0
+          },
+          "93_RM00103": {
+            "in_cnt": 1,
+            "out_cnt": 0,
+            "in_amt": 3155.81,
+            "out_amt": 0.0
+          },
+          "94_RM00104": {
+            "in_cnt": 1,
+            "out_cnt": 0,
+            "in_amt": 5987.45,
+            "out_amt": 0.0
+          }
+        }
+      },
+      {
+        "hop": 2,
+        "label": "Hop 2: Intermediary mule accounts redistribute $73,193.86 across 12 transfer(s).",
+        "tx_count": 12,
+        "amount_moved": 73193.86,
+        "cumulative_amount": 150461.56,
+        "active_accounts": [
+          "80_RM00105",
+          "81_RM00106",
+          "82_RM00107",
+          "83_RM00108",
+          "84_RM00109",
+          "85_RM00110",
+          "86_RM00111",
+          "88_RC00098",
+          "90_RM00100",
+          "91_RM00101",
+          "92_RM00102",
+          "93_RM00103",
+          "94_RM00104"
+        ],
+        "accounts_up_to_hop": [
+          "80_RM00105",
+          "81_RM00106",
+          "82_RM00107",
+          "83_RM00108",
+          "84_RM00109",
+          "85_RM00110",
+          "86_RM00111",
+          "87_RS00097",
+          "88_RC00098",
+          "90_RM00100",
+          "91_RM00101",
+          "92_RM00102",
+          "93_RM00103",
+          "94_RM00104"
+        ],
+        "accounts_up_to_hop_count": 14,
+        "edge_ids_at_hop": [
+          "e:40497:3",
+          "e:40513:4",
+          "e:40549:7",
+          "e:40593:10",
+          "e:40603:11",
+          "e:40634:15",
+          "e:40643:16",
+          "e:40684:20",
+          "e:40710:21",
+          "e:40711:22",
+          "e:40721:23",
+          "e:40725:24"
+        ],
+        "edge_ids_up_to_hop": [
+          "e:40463:1",
+          "e:40474:2",
+          "e:40525:5",
+          "e:40536:6",
+          "e:40550:8",
+          "e:40564:9",
+          "e:40609:12",
+          "e:40624:13",
+          "e:40628:14",
+          "e:40648:17",
+          "e:40649:18",
+          "e:40652:19",
+          "e:40497:3",
+          "e:40513:4",
+          "e:40549:7",
+          "e:40593:10",
+          "e:40603:11",
+          "e:40634:15",
+          "e:40643:16",
+          "e:40684:20",
+          "e:40710:21",
+          "e:40711:22",
+          "e:40721:23",
+          "e:40725:24"
+        ],
+        "edges": [
+          {
+            "tx_id": 40497,
+            "edge_id": "e:40497:3",
+            "ts": "2022-09-09T20:10:00Z",
+            "src": "90_RM00100",
+            "dst": "88_RC00098",
+            "amt": 3486.38,
+            "fmt": "ACH",
+            "hop": 2
+          },
+          {
+            "tx_id": 40513,
+            "edge_id": "e:40513:4",
+            "ts": "2022-09-09T20:14:00Z",
+            "src": "93_RM00103",
+            "dst": "88_RC00098",
+            "amt": 3113.24,
+            "fmt": "ACH",
+            "hop": 2
+          },
+          {
+            "tx_id": 40549,
+            "edge_id": "e:40549:7",
+            "ts": "2022-09-09T20:26:00Z",
+            "src": "83_RM00108",
+            "dst": "88_RC00098",
+            "amt": 8322.69,
+            "fmt": "ACH",
+            "hop": 2
+          },
+          {
+            "tx_id": 40593,
+            "edge_id": "e:40593:10",
+            "ts": "2022-09-09T20:36:00Z",
+            "src": "81_RM00106",
+            "dst": "88_RC00098",
+            "amt": 8727.12,
+            "fmt": "ACH",
+            "hop": 2
+          },
+          {
+            "tx_id": 40603,
+            "edge_id": "e:40603:11",
+            "ts": "2022-09-09T20:39:00Z",
+            "src": "85_RM00110",
+            "dst": "88_RC00098",
+            "amt": 5685.27,
+            "fmt": "ACH",
+            "hop": 2
+          },
+          {
+            "tx_id": 40634,
+            "edge_id": "e:40634:15",
+            "ts": "2022-09-09T20:47:00Z",
+            "src": "92_RM00102",
+            "dst": "88_RC00098",
+            "amt": 4114.23,
+            "fmt": "ACH",
+            "hop": 2
+          },
+          {
+            "tx_id": 40643,
+            "edge_id": "e:40643:16",
+            "ts": "2022-09-09T20:50:00Z",
+            "src": "94_RM00104",
+            "dst": "88_RC00098",
+            "amt": 5499.4,
+            "fmt": "ACH",
+            "hop": 2
+          },
+          {
+            "tx_id": 40684,
+            "edge_id": "e:40684:20",
+            "ts": "2022-09-09T21:04:00Z",
+            "src": "80_RM00105",
+            "dst": "88_RC00098",
+            "amt": 7256.49,
+            "fmt": "ACH",
+            "hop": 2
+          },
+          {
+            "tx_id": 40710,
+            "edge_id": "e:40710:21",
+            "ts": "2022-09-09T21:11:00Z",
+            "src": "82_RM00107",
+            "dst": "88_RC00098",
+            "amt": 8317.57,
+            "fmt": "ACH",
+            "hop": 2
+          },
+          {
+            "tx_id": 40711,
+            "edge_id": "e:40711:22",
+            "ts": "2022-09-09T21:11:00Z",
+            "src": "86_RM00111",
+            "dst": "88_RC00098",
+            "amt": 7280.34,
+            "fmt": "ACH",
+            "hop": 2
+          },
+          {
+            "tx_id": 40721,
+            "edge_id": "e:40721:23",
+            "ts": "2022-09-09T21:15:00Z",
+            "src": "91_RM00101",
+            "dst": "88_RC00098",
+            "amt": 6243.74,
+            "fmt": "ACH",
+            "hop": 2
+          },
+          {
+            "tx_id": 40725,
+            "edge_id": "e:40725:24",
+            "ts": "2022-09-09T21:16:00Z",
+            "src": "84_RM00109",
+            "dst": "88_RC00098",
+            "amt": 5147.39,
+            "fmt": "ACH",
+            "hop": 2
+          }
+        ],
+        "cumulative_flows": {
+          "80_RM00105": {
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 8000.0,
+            "out_amt": 7256.49
+          },
+          "81_RM00106": {
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 8894.43,
+            "out_amt": 8727.12
+          },
+          "82_RM00107": {
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 8656.59,
+            "out_amt": 8317.57
+          },
+          "83_RM00108": {
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 8621.11,
+            "out_amt": 8322.69
+          },
+          "84_RM00109": {
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 5514.4,
+            "out_amt": 5147.39
+          },
+          "85_RM00110": {
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 6204.17,
+            "out_amt": 5685.27
+          },
+          "86_RM00111": {
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 7799.81,
+            "out_amt": 7280.34
+          },
+          "87_RS00097": {
+            "in_cnt": 0,
+            "out_cnt": 12,
+            "in_amt": 0.0,
+            "out_amt": 77267.7
+          },
+          "88_RC00098": {
+            "in_cnt": 12,
+            "out_cnt": 0,
+            "in_amt": 73193.86,
+            "out_amt": 0.0
+          },
+          "89_RX00099": {
+            "in_cnt": 0,
+            "out_cnt": 0,
+            "in_amt": 0.0,
+            "out_amt": 0.0
+          },
+          "90_RM00100": {
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 3639.68,
+            "out_amt": 3486.38
+          },
+          "91_RM00101": {
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 6362.52,
+            "out_amt": 6243.74
+          },
+          "92_RM00102": {
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 4431.73,
+            "out_amt": 4114.23
+          },
+          "93_RM00103": {
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 3155.81,
+            "out_amt": 3113.24
+          },
+          "94_RM00104": {
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 5987.45,
+            "out_amt": 5499.4
+          }
+        }
+      },
+      {
+        "hop": 3,
+        "label": "Hop 3: Funds consolidated into collector / destination account(s) across 1 transfer(s).",
+        "tx_count": 1,
+        "amount_moved": 65874.46,
+        "cumulative_amount": 216336.02,
+        "active_accounts": [
+          "88_RC00098",
+          "89_RX00099"
+        ],
+        "accounts_up_to_hop": [
+          "80_RM00105",
+          "81_RM00106",
+          "82_RM00107",
+          "83_RM00108",
+          "84_RM00109",
+          "85_RM00110",
+          "86_RM00111",
+          "87_RS00097",
+          "88_RC00098",
+          "89_RX00099",
+          "90_RM00100",
+          "91_RM00101",
+          "92_RM00102",
+          "93_RM00103",
+          "94_RM00104"
+        ],
+        "accounts_up_to_hop_count": 15,
+        "edge_ids_at_hop": [
+          "e:40768:25"
+        ],
+        "edge_ids_up_to_hop": [
+          "e:40463:1",
+          "e:40474:2",
+          "e:40525:5",
+          "e:40536:6",
+          "e:40550:8",
+          "e:40564:9",
+          "e:40609:12",
+          "e:40624:13",
+          "e:40628:14",
+          "e:40648:17",
+          "e:40649:18",
+          "e:40652:19",
+          "e:40497:3",
+          "e:40513:4",
+          "e:40549:7",
+          "e:40593:10",
+          "e:40603:11",
+          "e:40634:15",
+          "e:40643:16",
+          "e:40684:20",
+          "e:40710:21",
+          "e:40711:22",
+          "e:40721:23",
+          "e:40725:24",
+          "e:40768:25"
+        ],
+        "edges": [
+          {
+            "tx_id": 40768,
+            "edge_id": "e:40768:25",
+            "ts": "2022-09-09T21:31:00Z",
+            "src": "88_RC00098",
+            "dst": "89_RX00099",
+            "amt": 65874.46,
+            "fmt": "Cash",
+            "hop": 3
+          }
+        ],
+        "cumulative_flows": {
+          "80_RM00105": {
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 8000.0,
+            "out_amt": 7256.49
+          },
+          "81_RM00106": {
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 8894.43,
+            "out_amt": 8727.12
+          },
+          "82_RM00107": {
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 8656.59,
+            "out_amt": 8317.57
+          },
+          "83_RM00108": {
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 8621.11,
+            "out_amt": 8322.69
+          },
+          "84_RM00109": {
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 5514.4,
+            "out_amt": 5147.39
+          },
+          "85_RM00110": {
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 6204.17,
+            "out_amt": 5685.27
+          },
+          "86_RM00111": {
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 7799.81,
+            "out_amt": 7280.34
+          },
+          "87_RS00097": {
+            "in_cnt": 0,
+            "out_cnt": 12,
+            "in_amt": 0.0,
+            "out_amt": 77267.7
+          },
+          "88_RC00098": {
+            "in_cnt": 12,
+            "out_cnt": 1,
+            "in_amt": 73193.86,
+            "out_amt": 65874.46
+          },
+          "89_RX00099": {
+            "in_cnt": 1,
+            "out_cnt": 0,
+            "in_amt": 65874.46,
+            "out_amt": 0.0
+          },
+          "90_RM00100": {
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 3639.68,
+            "out_amt": 3486.38
+          },
+          "91_RM00101": {
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 6362.52,
+            "out_amt": 6243.74
+          },
+          "92_RM00102": {
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 4431.73,
+            "out_amt": 4114.23
+          },
+          "93_RM00103": {
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 3155.81,
+            "out_amt": 3113.24
+          },
+          "94_RM00104": {
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 5987.45,
+            "out_amt": 5499.4
+          }
+        }
+      }
+    ],
+    "fund_movement": {
+      "sources": [
+        "87_RS00097"
+      ],
+      "intermediaries": [
+        "81_RM00106",
+        "83_RM00108",
+        "80_RM00105",
+        "82_RM00107",
+        "84_RM00109",
+        "85_RM00110",
+        "86_RM00111",
+        "91_RM00101",
+        "92_RM00102",
+        "94_RM00104",
+        "90_RM00100",
+        "93_RM00103"
+      ],
+      "consolidators": [
+        "88_RC00098",
+        "89_RX00099"
+      ],
+      "terminal_receivers": [
+        "89_RX00099"
+      ],
+      "note": "Roles are inferred from observed internal transfers; external bank settlements outside the CSV/stream window are not observable."
+    },
+    "explanations": [
+      {
+        "acc": "80_RM00105",
+        "risk": 0.9999,
+        "reasons": [
+          {
+            "text": "Flagged by the model on its overall pattern",
+            "severity": 1,
+            "tx_ids": []
+          }
+        ]
+      },
+      {
+        "acc": "81_RM00106",
+        "risk": 1.0,
+        "reasons": [
+          {
+            "text": "Flagged by the model on its overall pattern",
+            "severity": 1,
+            "tx_ids": []
+          }
+        ]
+      },
+      {
+        "acc": "82_RM00107",
+        "risk": 0.9999,
+        "reasons": [
+          {
+            "text": "Flagged by the model on its overall pattern",
+            "severity": 1,
+            "tx_ids": []
+          }
+        ]
+      },
+      {
+        "acc": "83_RM00108",
+        "risk": 1.0,
+        "reasons": [
+          {
+            "text": "Flagged by the model on its overall pattern",
+            "severity": 1,
+            "tx_ids": []
+          }
+        ]
+      },
+      {
+        "acc": "84_RM00109",
+        "risk": 0.9999,
+        "reasons": [
+          {
+            "text": "Flagged by the model on its overall pattern",
+            "severity": 1,
+            "tx_ids": []
+          }
+        ]
+      },
+      {
+        "acc": "85_RM00110",
+        "risk": 0.9999,
+        "reasons": [
+          {
+            "text": "Flagged by the model on its overall pattern",
+            "severity": 1,
+            "tx_ids": []
+          }
+        ]
+      },
+      {
+        "acc": "86_RM00111",
+        "risk": 0.9999,
+        "reasons": [
+          {
+            "text": "Flagged by the model on its overall pattern",
+            "severity": 1,
+            "tx_ids": []
+          }
+        ]
+      },
+      {
+        "acc": "87_RS00097",
+        "risk": 0.9987,
+        "reasons": [
+          {
+            "text": "Sent to 12 distinct accounts on 2022-09-09",
+            "severity": 1,
+            "tx_ids": [
+              40463,
+              40474,
+              40525,
+              40536,
+              40550,
+              40564,
+              40609,
+              40624,
+              40628,
+              40648,
+              40649,
+              40652
+            ]
+          }
+        ]
+      },
+      {
+        "acc": "88_RC00098",
+        "risk": 1.0,
+        "reasons": [
+          {
+            "text": "Low fund retention: forwarded 90.0% across 12 incoming transfers ($65,874.46 of $73,193.86)",
+            "severity": 3,
+            "tx_ids": [
+              40768,
+              40725,
+              40721,
+              40711,
+              40710,
+              40684,
+              40643,
+              40634,
+              40603,
+              40593,
+              40549,
+              40513,
+              40497
+            ]
+          },
+          {
+            "text": "Received from 12 distinct accounts on 2022-09-09",
+            "severity": 1,
+            "tx_ids": [
+              40497,
+              40513,
+              40549,
+              40593,
+              40603,
+              40634,
+              40643,
+              40684,
+              40710,
+              40711,
+              40721,
+              40725
+            ]
+          }
+        ]
+      },
+      {
+        "acc": "89_RX00099",
+        "risk": 0.9988,
+        "reasons": [
+          {
+            "text": "Flagged by the model on its overall pattern",
+            "severity": 1,
+            "tx_ids": []
+          }
+        ]
+      },
+      {
+        "acc": "90_RM00100",
+        "risk": 0.9998,
+        "reasons": [
+          {
+            "text": "Flagged by the model on its overall pattern",
+            "severity": 1,
+            "tx_ids": []
+          }
+        ]
+      },
+      {
+        "acc": "91_RM00101",
+        "risk": 0.9999,
+        "reasons": [
+          {
+            "text": "Flagged by the model on its overall pattern",
+            "severity": 1,
+            "tx_ids": []
+          }
+        ]
+      },
+      {
+        "acc": "92_RM00102",
+        "risk": 0.9999,
+        "reasons": [
+          {
+            "text": "Flagged by the model on its overall pattern",
+            "severity": 1,
+            "tx_ids": []
+          }
+        ]
+      },
+      {
+        "acc": "93_RM00103",
+        "risk": 0.9997,
+        "reasons": [
+          {
+            "text": "Flagged by the model on its overall pattern",
+            "severity": 1,
+            "tx_ids": []
+          }
+        ]
+      },
+      {
+        "acc": "94_RM00104",
+        "risk": 0.9999,
+        "reasons": [
+          {
+            "text": "Flagged by the model on its overall pattern",
+            "severity": 1,
+            "tx_ids": []
+          }
+        ]
+      }
+    ],
+    "freeze_recommendations": [],
+    "notes": [],
+    "case_id": null,
+    "elements": {
+      "nodes": [
+        {
+          "data": {
+            "id": "80_RM00105",
+            "label": "80_RM00105",
+            "risk": 0.9999,
+            "risk_pct": 100.0,
+            "band": "High",
+            "in_ring": true,
+            "role": "Mule / Intermediary",
+            "role_code": "mule",
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 8000.0,
+            "out_amt": 7256.49,
+            "detection_status": "Flagged"
+          }
+        },
+        {
+          "data": {
+            "id": "81_RM00106",
+            "label": "81_RM00106",
+            "risk": 1.0,
+            "risk_pct": 100.0,
+            "band": "High",
+            "in_ring": true,
+            "role": "Mule / Intermediary",
+            "role_code": "mule",
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 8894.43,
+            "out_amt": 8727.12,
+            "detection_status": "Flagged"
+          }
+        },
+        {
+          "data": {
+            "id": "82_RM00107",
+            "label": "82_RM00107",
+            "risk": 0.9999,
+            "risk_pct": 100.0,
+            "band": "High",
+            "in_ring": true,
+            "role": "Mule / Intermediary",
+            "role_code": "mule",
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 8656.59,
+            "out_amt": 8317.57,
+            "detection_status": "Flagged"
+          }
+        },
+        {
+          "data": {
+            "id": "83_RM00108",
+            "label": "83_RM00108",
+            "risk": 1.0,
+            "risk_pct": 100.0,
+            "band": "High",
+            "in_ring": true,
+            "role": "Mule / Intermediary",
+            "role_code": "mule",
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 8621.11,
+            "out_amt": 8322.69,
+            "detection_status": "Flagged"
+          }
+        },
+        {
+          "data": {
+            "id": "84_RM00109",
+            "label": "84_RM00109",
+            "risk": 0.9999,
+            "risk_pct": 100.0,
+            "band": "High",
+            "in_ring": true,
+            "role": "Mule / Intermediary",
+            "role_code": "mule",
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 5514.4,
+            "out_amt": 5147.39,
+            "detection_status": "Flagged"
+          }
+        },
+        {
+          "data": {
+            "id": "85_RM00110",
+            "label": "85_RM00110",
+            "risk": 0.9999,
+            "risk_pct": 100.0,
+            "band": "High",
+            "in_ring": true,
+            "role": "Mule / Intermediary",
+            "role_code": "mule",
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 6204.17,
+            "out_amt": 5685.27,
+            "detection_status": "Flagged"
+          }
+        },
+        {
+          "data": {
+            "id": "86_RM00111",
+            "label": "86_RM00111",
+            "risk": 0.9999,
+            "risk_pct": 100.0,
+            "band": "High",
+            "in_ring": true,
+            "role": "Mule / Intermediary",
+            "role_code": "mule",
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 7799.81,
+            "out_amt": 7280.34,
+            "detection_status": "Flagged"
+          }
+        },
+        {
+          "data": {
+            "id": "87_RS00097",
+            "label": "87_RS00097",
+            "risk": 0.9987,
+            "risk_pct": 99.9,
+            "band": "High",
+            "in_ring": true,
+            "role": "Source Account",
+            "role_code": "source",
+            "in_cnt": 0,
+            "out_cnt": 12,
+            "in_amt": 0.0,
+            "out_amt": 77267.7,
+            "detection_status": "Flagged"
+          }
+        },
+        {
+          "data": {
+            "id": "88_RC00098",
+            "label": "88_RC00098",
+            "risk": 1.0,
+            "risk_pct": 100.0,
+            "band": "High",
+            "in_ring": true,
+            "role": "Collector / Consolidator",
+            "role_code": "collector",
+            "in_cnt": 12,
+            "out_cnt": 1,
+            "in_amt": 73193.86,
+            "out_amt": 65874.46,
+            "detection_status": "Flagged"
+          }
+        },
+        {
+          "data": {
+            "id": "89_RX00099",
+            "label": "89_RX00099",
+            "risk": 0.9988,
+            "risk_pct": 99.9,
+            "band": "High",
+            "in_ring": true,
+            "role": "Collector / Destination",
+            "role_code": "collector",
+            "in_cnt": 1,
+            "out_cnt": 0,
+            "in_amt": 65874.46,
+            "out_amt": 0.0,
+            "detection_status": "Flagged"
+          }
+        },
+        {
+          "data": {
+            "id": "90_RM00100",
+            "label": "90_RM00100",
+            "risk": 0.9998,
+            "risk_pct": 100.0,
+            "band": "High",
+            "in_ring": true,
+            "role": "Mule / Intermediary",
+            "role_code": "mule",
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 3639.68,
+            "out_amt": 3486.38,
+            "detection_status": "Flagged"
+          }
+        },
+        {
+          "data": {
+            "id": "91_RM00101",
+            "label": "91_RM00101",
+            "risk": 0.9999,
+            "risk_pct": 100.0,
+            "band": "High",
+            "in_ring": true,
+            "role": "Mule / Intermediary",
+            "role_code": "mule",
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 6362.52,
+            "out_amt": 6243.74,
+            "detection_status": "Flagged"
+          }
+        },
+        {
+          "data": {
+            "id": "92_RM00102",
+            "label": "92_RM00102",
+            "risk": 0.9999,
+            "risk_pct": 100.0,
+            "band": "High",
+            "in_ring": true,
+            "role": "Mule / Intermediary",
+            "role_code": "mule",
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 4431.73,
+            "out_amt": 4114.23,
+            "detection_status": "Flagged"
+          }
+        },
+        {
+          "data": {
+            "id": "93_RM00103",
+            "label": "93_RM00103",
+            "risk": 0.9997,
+            "risk_pct": 100.0,
+            "band": "High",
+            "in_ring": true,
+            "role": "Mule / Intermediary",
+            "role_code": "mule",
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 3155.81,
+            "out_amt": 3113.24,
+            "detection_status": "Flagged"
+          }
+        },
+        {
+          "data": {
+            "id": "94_RM00104",
+            "label": "94_RM00104",
+            "risk": 0.9999,
+            "risk_pct": 100.0,
+            "band": "High",
+            "in_ring": true,
+            "role": "Mule / Intermediary",
+            "role_code": "mule",
+            "in_cnt": 1,
+            "out_cnt": 1,
+            "in_amt": 5987.45,
+            "out_amt": 5499.4,
+            "detection_status": "Flagged"
+          }
+        }
+      ],
+      "edges": [
+        {
+          "data": {
+            "id": "e:40463:1",
+            "tx_id": 40463,
+            "source": "87_RS00097",
+            "target": "90_RM00100",
+            "amt": 3639.68,
+            "ts": "2022-09-09T19:59:00Z",
+            "fmt": "Wire",
+            "hop": 1,
+            "internal": true
+          }
+        },
+        {
+          "data": {
+            "id": "e:40474:2",
+            "tx_id": 40474,
+            "source": "87_RS00097",
+            "target": "93_RM00103",
+            "amt": 3155.81,
+            "ts": "2022-09-09T20:02:00Z",
+            "fmt": "Wire",
+            "hop": 1,
+            "internal": true
+          }
+        },
+        {
+          "data": {
+            "id": "e:40497:3",
+            "tx_id": 40497,
+            "source": "90_RM00100",
+            "target": "88_RC00098",
+            "amt": 3486.38,
+            "ts": "2022-09-09T20:10:00Z",
+            "fmt": "ACH",
+            "hop": 2,
+            "internal": true
+          }
+        },
+        {
+          "data": {
+            "id": "e:40513:4",
+            "tx_id": 40513,
+            "source": "93_RM00103",
+            "target": "88_RC00098",
+            "amt": 3113.24,
+            "ts": "2022-09-09T20:14:00Z",
+            "fmt": "ACH",
+            "hop": 2,
+            "internal": true
+          }
+        },
+        {
+          "data": {
+            "id": "e:40525:5",
+            "tx_id": 40525,
+            "source": "87_RS00097",
+            "target": "81_RM00106",
+            "amt": 8894.43,
+            "ts": "2022-09-09T20:19:00Z",
+            "fmt": "Wire",
+            "hop": 1,
+            "internal": true
+          }
+        },
+        {
+          "data": {
+            "id": "e:40536:6",
+            "tx_id": 40536,
+            "source": "87_RS00097",
+            "target": "83_RM00108",
+            "amt": 8621.11,
+            "ts": "2022-09-09T20:23:00Z",
+            "fmt": "Wire",
+            "hop": 1,
+            "internal": true
+          }
+        },
+        {
+          "data": {
+            "id": "e:40549:7",
+            "tx_id": 40549,
+            "source": "83_RM00108",
+            "target": "88_RC00098",
+            "amt": 8322.69,
+            "ts": "2022-09-09T20:26:00Z",
+            "fmt": "ACH",
+            "hop": 2,
+            "internal": true
+          }
+        },
+        {
+          "data": {
+            "id": "e:40550:8",
+            "tx_id": 40550,
+            "source": "87_RS00097",
+            "target": "85_RM00110",
+            "amt": 6204.17,
+            "ts": "2022-09-09T20:26:00Z",
+            "fmt": "Wire",
+            "hop": 1,
+            "internal": true
+          }
+        },
+        {
+          "data": {
+            "id": "e:40564:9",
+            "tx_id": 40564,
+            "source": "87_RS00097",
+            "target": "94_RM00104",
+            "amt": 5987.45,
+            "ts": "2022-09-09T20:30:00Z",
+            "fmt": "Wire",
+            "hop": 1,
+            "internal": true
+          }
+        },
+        {
+          "data": {
+            "id": "e:40593:10",
+            "tx_id": 40593,
+            "source": "81_RM00106",
+            "target": "88_RC00098",
+            "amt": 8727.12,
+            "ts": "2022-09-09T20:36:00Z",
+            "fmt": "ACH",
+            "hop": 2,
+            "internal": true
+          }
+        },
+        {
+          "data": {
+            "id": "e:40603:11",
+            "tx_id": 40603,
+            "source": "85_RM00110",
+            "target": "88_RC00098",
+            "amt": 5685.27,
+            "ts": "2022-09-09T20:39:00Z",
+            "fmt": "ACH",
+            "hop": 2,
+            "internal": true
+          }
+        },
+        {
+          "data": {
+            "id": "e:40609:12",
+            "tx_id": 40609,
+            "source": "87_RS00097",
+            "target": "92_RM00102",
+            "amt": 4431.73,
+            "ts": "2022-09-09T20:40:00Z",
+            "fmt": "Wire",
+            "hop": 1,
+            "internal": true
+          }
+        },
+        {
+          "data": {
+            "id": "e:40624:13",
+            "tx_id": 40624,
+            "source": "87_RS00097",
+            "target": "80_RM00105",
+            "amt": 8000.0,
+            "ts": "2022-09-09T20:45:00Z",
+            "fmt": "Wire",
+            "hop": 1,
+            "internal": true
+          }
+        },
+        {
+          "data": {
+            "id": "e:40628:14",
+            "tx_id": 40628,
+            "source": "87_RS00097",
+            "target": "82_RM00107",
+            "amt": 8656.59,
+            "ts": "2022-09-09T20:46:00Z",
+            "fmt": "Wire",
+            "hop": 1,
+            "internal": true
+          }
+        },
+        {
+          "data": {
+            "id": "e:40634:15",
+            "tx_id": 40634,
+            "source": "92_RM00102",
+            "target": "88_RC00098",
+            "amt": 4114.23,
+            "ts": "2022-09-09T20:47:00Z",
+            "fmt": "ACH",
+            "hop": 2,
+            "internal": true
+          }
+        },
+        {
+          "data": {
+            "id": "e:40643:16",
+            "tx_id": 40643,
+            "source": "94_RM00104",
+            "target": "88_RC00098",
+            "amt": 5499.4,
+            "ts": "2022-09-09T20:50:00Z",
+            "fmt": "ACH",
+            "hop": 2,
+            "internal": true
+          }
+        },
+        {
+          "data": {
+            "id": "e:40648:17",
+            "tx_id": 40648,
+            "source": "87_RS00097",
+            "target": "84_RM00109",
+            "amt": 5514.4,
+            "ts": "2022-09-09T20:51:00Z",
+            "fmt": "Wire",
+            "hop": 1,
+            "internal": true
+          }
+        },
+        {
+          "data": {
+            "id": "e:40649:18",
+            "tx_id": 40649,
+            "source": "87_RS00097",
+            "target": "86_RM00111",
+            "amt": 7799.81,
+            "ts": "2022-09-09T20:51:00Z",
+            "fmt": "Wire",
+            "hop": 1,
+            "internal": true
+          }
+        },
+        {
+          "data": {
+            "id": "e:40652:19",
+            "tx_id": 40652,
+            "source": "87_RS00097",
+            "target": "91_RM00101",
+            "amt": 6362.52,
+            "ts": "2022-09-09T20:53:00Z",
+            "fmt": "Wire",
+            "hop": 1,
+            "internal": true
+          }
+        },
+        {
+          "data": {
+            "id": "e:40684:20",
+            "tx_id": 40684,
+            "source": "80_RM00105",
+            "target": "88_RC00098",
+            "amt": 7256.49,
+            "ts": "2022-09-09T21:04:00Z",
+            "fmt": "ACH",
+            "hop": 2,
+            "internal": true
+          }
+        },
+        {
+          "data": {
+            "id": "e:40710:21",
+            "tx_id": 40710,
+            "source": "82_RM00107",
+            "target": "88_RC00098",
+            "amt": 8317.57,
+            "ts": "2022-09-09T21:11:00Z",
+            "fmt": "ACH",
+            "hop": 2,
+            "internal": true
+          }
+        },
+        {
+          "data": {
+            "id": "e:40711:22",
+            "tx_id": 40711,
+            "source": "86_RM00111",
+            "target": "88_RC00098",
+            "amt": 7280.34,
+            "ts": "2022-09-09T21:11:00Z",
+            "fmt": "ACH",
+            "hop": 2,
+            "internal": true
+          }
+        },
+        {
+          "data": {
+            "id": "e:40721:23",
+            "tx_id": 40721,
+            "source": "91_RM00101",
+            "target": "88_RC00098",
+            "amt": 6243.74,
+            "ts": "2022-09-09T21:15:00Z",
+            "fmt": "ACH",
+            "hop": 2,
+            "internal": true
+          }
+        },
+        {
+          "data": {
+            "id": "e:40725:24",
+            "tx_id": 40725,
+            "source": "84_RM00109",
+            "target": "88_RC00098",
+            "amt": 5147.39,
+            "ts": "2022-09-09T21:16:00Z",
+            "fmt": "ACH",
+            "hop": 2,
+            "internal": true
+          }
+        },
+        {
+          "data": {
+            "id": "e:40768:25",
+            "tx_id": 40768,
+            "source": "88_RC00098",
+            "target": "89_RX00099",
+            "amt": 65874.46,
+            "ts": "2022-09-09T21:31:00Z",
+            "fmt": "Cash",
+            "hop": 3,
+            "internal": true
+          }
+        }
+      ]
+    }
+  },
+  "report_code": "REPORT_001",
+  "analysis_type_label": "LIVE ANALYSIS",
+  "generated_date": "2026-12-11",
+  "generated_time": "20:40:56 UTC",
+  "investigator_id": "analyst",
+  "status": "finalized"
+}

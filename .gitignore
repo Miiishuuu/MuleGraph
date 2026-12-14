@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Local databases and generated data
+*.db
+*.sqlite
+*.sqlite3
+uploads/
+
+# SQLite temporary files
+*.db-wal
+*.db-shm
+
+*.db
+*.db-*
+*.sqlite
+*.sqlite3

@@ -1,0 +1,1495 @@
+{
+  "session_id": "0c3e47ecee0e4ff4a005887ab1f33e64",
+  "analysis_type": "DATA_ANALYSIS",
+  "dataset_name": "sample_tx.csv",
+  "threshold": 0.7,
+  "critical_threshold": 0.9,
+  "accounts_checked": 17,
+  "suspicious_count": 2,
+  "non_suspicious_count": 15,
+  "rings_detected": 1,
+  "rings": [
+    {
+      "accounts": [
+        "BR_COLLECTOR_Z",
+        "BR_MULE_HUB",
+        "BR_SRC_01",
+        "BR_SRC_02",
+        "BR_SRC_03",
+        "BR_SRC_04",
+        "BR_SRC_05",
+        "BR_SRC_06",
+        "BR_SRC_07",
+        "BR_SRC_08",
+        "BR_SRC_09",
+        "BR_SRC_10",
+        "BR_SRC_11"
+      ],
+      "size": 13,
+      "risk_sum": 9.3604,
+      "risk_mean": 0.72,
+      "amount": 106100.0,
+      "shape": "fan-out/fan-in",
+      "summary": "Fan-out/fan-in cluster of 13 accounts transferring $106,100.00 internally (mean risk 0.72).",
+      "ground_truth_share": 0.0,
+      "ring_key": "cb394c53aa4a4c1a",
+      "id": 8
+    }
+  ],
+  "total_suspicious_amt": 106100.0,
+  "critical_alerts_count": 2,
+  "high_risk_accounts": 2,
+  "suspicious_accounts": [
+    {
+      "acc": "BR_MULE_HUB",
+      "role": "Collector / Destination",
+      "risk": 1.0,
+      "risk_pct": 100.0,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 11,
+      "out_cnt": 1,
+      "in_amt": 56100.0,
+      "out_amt": 50000.0,
+      "senders": [
+        "BR_SRC_01",
+        "BR_SRC_02",
+        "BR_SRC_03",
+        "BR_SRC_04",
+        "BR_SRC_05",
+        "BR_SRC_06",
+        "BR_SRC_07",
+        "BR_SRC_08",
+        "BR_SRC_09",
+        "BR_SRC_10"
+      ],
+      "receivers": [
+        "BR_COLLECTOR_Z"
+      ],
+      "connected_count": 11,
+      "max_hops": 3,
+      "reasons": [
+        "Low fund retention: forwarded 89.1% across 11 incoming transfers ($50,000.00 of $56,100.00)",
+        "Received from 11 distinct accounts on 2022-09-10"
+      ],
+      "ring_id": 8,
+      "ring_code": "MR-008",
+      "detection_status": "Freeze Recommended",
+      "last_ts": "2022-09-10T10:22:00Z"
+    },
+    {
+      "acc": "BR_COLLECTOR_Z",
+      "role": "Collector / Destination",
+      "risk": 0.9988,
+      "risk_pct": 99.9,
+      "band": "High",
+      "priority": "CRITICAL",
+      "in_cnt": 1,
+      "out_cnt": 0,
+      "in_amt": 50000.0,
+      "out_amt": 0.0,
+      "senders": [
+        "BR_MULE_HUB"
+      ],
+      "receivers": [],
+      "connected_count": 1,
+      "max_hops": 3,
+      "reasons": [
+        "Flagged by the model on its overall pattern"
+      ],
+      "ring_id": 8,
+      "ring_code": "MR-008",
+      "detection_status": "Freeze Recommended",
+      "last_ts": "2022-09-10T10:22:00Z"
+    }
+  ],
+  "ai_summary": "During the uploaded dataset analysis, the system examined 17 account(s) and identified 2 account(s) (15 non-suspicious) with potentially suspicious transaction behaviour totaling $106,100.00 in linked transfers across 1 detected potential mule ring(s).\n\nNetwork role analysis indicates money moved through collector/destination account(s) BR_MULE_HUB, BR_COLLECTOR_Z.\n\nTop flagged account BR_MULE_HUB received $56,100.00 across 11 incoming transfer(s) and transferred $50,000.00 across 1 outgoing transfer(s) across up to 3 hop(s). The system assigned this account a risk score of 100/100 (status: Freeze Recommended).\n\nPrimary detection driver for BR_MULE_HUB: Low fund retention: forwarded 89.1% across 11 incoming transfers ($50,000.00 of $56,100.00).\n\nPlain-language guide: Fan-in means several accounts are sending money into one account. Fan-out means one account is distributing money out to several accounts. Multiple hops means money is passing through several intermediary accounts before reaching a collector or destination.\n\nRecommended next steps: Review each flagged account's incoming senders, outgoing receivers, and hop timeline; generate a freeze recommendation for supervisor approval where evidence warrants a hold; and archive the generated PDF/CSV evidence dossier before taking enforcement action.",
+  "primary_ring_report": {
+    "report_id": "MGR-008-CB394C",
+    "ring_code": "MR-008",
+    "ring": {
+      "accounts": [
+        "BR_COLLECTOR_Z",
+        "BR_MULE_HUB",
+        "BR_SRC_01",
+        "BR_SRC_02",
+        "BR_SRC_03",
+        "BR_SRC_04",
+        "BR_SRC_05",
+        "BR_SRC_06",
+        "BR_SRC_07",
+        "BR_SRC_08",
+        "BR_SRC_09",
+        "BR_SRC_10",
+        "BR_SRC_11"
+      ],
+      "size": 13,
+      "risk_sum": 9.3604,
+      "risk_mean": 0.72,
+      "amount": 106100.0,
+      "shape": "fan-out/fan-in",
+      "summary": "Fan-out/fan-in cluster of 13 accounts transferring $106,100.00 internally (mean risk 0.72).",
+      "ground_truth_share": 0.0,
+      "ring_key": "cb394c53aa4a4c1a",
+      "id": 8
+    },
+    "overall_risk": 0.72,
+    "overall_risk_pct": 72.0,
+    "risk_category": "Medium",
+    "priority": "MEDIUM",
+    "threshold": 0.7,
+    "tx_count": 12,
+    "first_ts": "2022-09-10T10:00:00Z",
+    "last_ts": "2022-09-10T10:22:00Z",
+    "hop_count": 2,
+    "investigation_status": "freeze_recommended",
+    "account_breakdown": [
+      {
+        "acc": "BR_MULE_HUB",
+        "in_cnt": 11,
+        "out_cnt": 1,
+        "in_amt": 56100.0,
+        "out_amt": 50000.0,
+        "net_retained": 6100.0,
+        "risk": 1.0,
+        "risk_pct": 100.0,
+        "band": "High",
+        "status": "Freeze Recommended",
+        "inferred_role": "Collector / Consolidator",
+        "role_code": "collector",
+        "rule_hits": 2
+      },
+      {
+        "acc": "BR_COLLECTOR_Z",
+        "in_cnt": 1,
+        "out_cnt": 0,
+        "in_amt": 50000.0,
+        "out_amt": 0.0,
+        "net_retained": 50000.0,
+        "risk": 0.9988,
+        "risk_pct": 99.9,
+        "band": "High",
+        "status": "Freeze Recommended",
+        "inferred_role": "Collector / Destination",
+        "role_code": "collector",
+        "rule_hits": 0
+      },
+      {
+        "acc": "BR_SRC_01",
+        "in_cnt": 0,
+        "out_cnt": 1,
+        "in_amt": 0.0,
+        "out_amt": 5000.0,
+        "net_retained": -5000.0,
+        "risk": 0.6698,
+        "risk_pct": 67.0,
+        "band": "Medium",
+        "status": "Normal",
+        "inferred_role": "Source Account",
+        "role_code": "source",
+        "rule_hits": 0
+      },
+      {
+        "acc": "BR_SRC_02",
+        "in_cnt": 0,
+        "out_cnt": 1,
+        "in_amt": 0.0,
+        "out_amt": 5100.0,
+        "net_retained": -5100.0,
+        "risk": 0.6698,
+        "risk_pct": 67.0,
+        "band": "Medium",
+        "status": "Normal",
+        "inferred_role": "Source Account",
+        "role_code": "source",
+        "rule_hits": 0
+      },
+      {
+        "acc": "BR_SRC_03",
+        "in_cnt": 0,
+        "out_cnt": 1,
+        "in_amt": 0.0,
+        "out_amt": 4900.0,
+        "net_retained": -4900.0,
+        "risk": 0.6698,
+        "risk_pct": 67.0,
+        "band": "Medium",
+        "status": "Normal",
+        "inferred_role": "Source Account",
+        "role_code": "source",
+        "rule_hits": 0
+      },
+      {
+        "acc": "BR_SRC_04",
+        "in_cnt": 0,
+        "out_cnt": 1,
+        "in_amt": 0.0,
+        "out_amt": 5200.0,
+        "net_retained": -5200.0,
+        "risk": 0.6698,
+        "risk_pct": 67.0,
+        "band": "Medium",
+        "status": "Normal",
+        "inferred_role": "Source Account",
+        "role_code": "source",
+        "rule_hits": 0
+      },
+      {
+        "acc": "BR_SRC_06",
+        "in_cnt": 0,
+        "out_cnt": 1,
+        "in_amt": 0.0,
+        "out_amt": 5300.0,
+        "net_retained": -5300.0,
+        "risk": 0.6698,
+        "risk_pct": 67.0,
+        "band": "Medium",
+        "status": "Normal",
+        "inferred_role": "Source Account",
+        "role_code": "source",
+        "rule_hits": 0
+      },
+      {
+        "acc": "BR_SRC_07",
+        "in_cnt": 0,
+        "out_cnt": 1,
+        "in_amt": 0.0,
+        "out_amt": 5050.0,
+        "net_retained": -5050.0,
+        "risk": 0.6698,
+        "risk_pct": 67.0,
+        "band": "Medium",
+        "status": "Normal",
+        "inferred_role": "Source Account",
+        "role_code": "source",
+        "rule_hits": 0
+      },
+      {
+        "acc": "BR_SRC_08",
+        "in_cnt": 0,
+        "out_cnt": 1,
+        "in_amt": 0.0,
+        "out_amt": 4950.0,
+        "net_retained": -4950.0,
+        "risk": 0.6698,
+        "risk_pct": 67.0,
+        "band": "Medium",
+        "status": "Normal",
+        "inferred_role": "Source Account",
+        "role_code": "source",
+        "rule_hits": 0
+      },
+      {
+        "acc": "BR_SRC_09",
+        "in_cnt": 0,
+        "out_cnt": 1,
+        "in_amt": 0.0,
+        "out_amt": 5150.0,
+        "net_retained": -5150.0,
+        "risk": 0.6698,
+        "risk_pct": 67.0,
+        "band": "Medium",
+        "status": "Normal",
+        "inferred_role": "Source Account",
+        "role_code": "source",
+        "rule_hits": 0
+      },
+      {
+        "acc": "BR_SRC_10",
+        "in_cnt": 0,
+        "out_cnt": 1,
+        "in_amt": 0.0,
+        "out_amt": 5250.0,
+        "net_retained": -5250.0,
+        "risk": 0.6698,
+        "risk_pct": 67.0,
+        "band": "Medium",
+        "status": "Normal",
+        "inferred_role": "Source Account",
+        "role_code": "source",
+        "rule_hits": 0
+      },
+      {
+        "acc": "BR_SRC_11",
+        "in_cnt": 0,
+        "out_cnt": 1,
+        "in_amt": 0.0,
+        "out_amt": 5400.0,
+        "net_retained": -5400.0,
+        "risk": 0.6698,
+        "risk_pct": 67.0,
+        "band": "Medium",
+        "status": "Normal",
+        "inferred_role": "Source Account",
+        "role_code": "source",
+        "rule_hits": 0
+      },
+      {
+        "acc": "BR_SRC_05",
+        "in_cnt": 0,
+        "out_cnt": 1,
+        "in_amt": 0.0,
+        "out_amt": 4800.0,
+        "net_retained": -4800.0,
+        "risk": 0.6638,
+        "risk_pct": 66.4,
+        "band": "Medium",
+        "status": "Normal",
+        "inferred_role": "Source Account",
+        "role_code": "source",
+        "rule_hits": 0
+      }
+    ],
+    "transactions": [
+      {
+        "tx_id": 18,
+        "edge_id": "e:18:1",
+        "ts": "2022-09-10T10:00:00Z",
+        "src": "BR_SRC_01",
+        "dst": "BR_MULE_HUB",
+        "amt": 5000.0,
+        "fmt": "Wire",
+        "hop": 1
+      },
+      {
+        "tx_id": 19,
+        "edge_id": "e:19:2",
+        "ts": "2022-09-10T10:02:00Z",
+        "src": "BR_SRC_02",
+        "dst": "BR_MULE_HUB",
+        "amt": 5100.0,
+        "fmt": "Wire",
+        "hop": 1
+      },
+      {
+        "tx_id": 20,
+        "edge_id": "e:20:3",
+        "ts": "2022-09-10T10:04:00Z",
+        "src": "BR_SRC_03",
+        "dst": "BR_MULE_HUB",
+        "amt": 4900.0,
+        "fmt": "Wire",
+        "hop": 1
+      },
+      {
+        "tx_id": 21,
+        "edge_id": "e:21:4",
+        "ts": "2022-09-10T10:06:00Z",
+        "src": "BR_SRC_04",
+        "dst": "BR_MULE_HUB",
+        "amt": 5200.0,
+        "fmt": "Wire",
+        "hop": 1
+      },
+      {
+        "tx_id": 22,
+        "edge_id": "e:22:5",
+        "ts": "2022-09-10T10:08:00Z",
+        "src": "BR_SRC_05",
+        "dst": "BR_MULE_HUB",
+        "amt": 4800.0,
+        "fmt": "Wire",
+        "hop": 1
+      },
+      {
+        "tx_id": 23,
+        "edge_id": "e:23:6",
+        "ts": "2022-09-10T10:10:00Z",
+        "src": "BR_SRC_06",
+        "dst": "BR_MULE_HUB",
+        "amt": 5300.0,
+        "fmt": "Wire",
+        "hop": 1
+      },
+      {
+        "tx_id": 24,
+        "edge_id": "e:24:7",
+        "ts": "2022-09-10T10:12:00Z",
+        "src": "BR_SRC_07",
+        "dst": "BR_MULE_HUB",
+        "amt": 5050.0,
+        "fmt": "Wire",
+        "hop": 1
+      },
+      {
+        "tx_id": 25,
+        "edge_id": "e:25:8",
+        "ts": "2022-09-10T10:14:00Z",
+        "src": "BR_SRC_08",
+        "dst": "BR_MULE_HUB",
+        "amt": 4950.0,
+        "fmt": "Wire",
+        "hop": 1
+      },
+      {
+        "tx_id": 26,
+        "edge_id": "e:26:9",
+        "ts": "2022-09-10T10:16:00Z",
+        "src": "BR_SRC_09",
+        "dst": "BR_MULE_HUB",
+        "amt": 5150.0,
+        "fmt": "Wire",
+        "hop": 1
+      },
+      {
+        "tx_id": 27,
+        "edge_id": "e:27:10",
+        "ts": "2022-09-10T10:18:00Z",
+        "src": "BR_SRC_10",
+        "dst": "BR_MULE_HUB",
+        "amt": 5250.0,
+        "fmt": "Wire",
+        "hop": 1
+      },
+      {
+        "tx_id": 28,
+        "edge_id": "e:28:11",
+        "ts": "2022-09-10T10:20:00Z",
+        "src": "BR_SRC_11",
+        "dst": "BR_MULE_HUB",
+        "amt": 5400.0,
+        "fmt": "Wire",
+        "hop": 1
+      },
+      {
+        "tx_id": 29,
+        "edge_id": "e:29:12",
+        "ts": "2022-09-10T10:22:00Z",
+        "src": "BR_MULE_HUB",
+        "dst": "BR_COLLECTOR_Z",
+        "amt": 50000.0,
+        "fmt": "Wire",
+        "hop": 2
+      }
+    ],
+    "hops": [
+      {
+        "hop": 1,
+        "label": "Hop 1: Source account(s) dispatch funds across 11 transfer(s) to 1 recipient(s).",
+        "tx_count": 11,
+        "amount_moved": 56100.0,
+        "cumulative_amount": 56100.0,
+        "active_accounts": [
+          "BR_MULE_HUB",
+          "BR_SRC_01",
+          "BR_SRC_02",
+          "BR_SRC_03",
+          "BR_SRC_04",
+          "BR_SRC_05",
+          "BR_SRC_06",
+          "BR_SRC_07",
+          "BR_SRC_08",
+          "BR_SRC_09",
+          "BR_SRC_10",
+          "BR_SRC_11"
+        ],
+        "accounts_up_to_hop": [
+          "BR_MULE_HUB",
+          "BR_SRC_01",
+          "BR_SRC_02",
+          "BR_SRC_03",
+          "BR_SRC_04",
+          "BR_SRC_05",
+          "BR_SRC_06",
+          "BR_SRC_07",
+          "BR_SRC_08",
+          "BR_SRC_09",
+          "BR_SRC_10",
+          "BR_SRC_11"
+        ],
+        "accounts_up_to_hop_count": 12,
+        "edge_ids_at_hop": [
+          "e:18:1",
+          "e:19:2",
+          "e:20:3",
+          "e:21:4",
+          "e:22:5",
+          "e:23:6",
+          "e:24:7",
+          "e:25:8",
+          "e:26:9",
+          "e:27:10",
+          "e:28:11"
+        ],
+        "edge_ids_up_to_hop": [
+          "e:18:1",
+          "e:19:2",
+          "e:20:3",
+          "e:21:4",
+          "e:22:5",
+          "e:23:6",
+          "e:24:7",
+          "e:25:8",
+          "e:26:9",
+          "e:27:10",
+          "e:28:11"
+        ],
+        "edges": [
+          {
+            "tx_id": 18,
+            "edge_id": "e:18:1",
+            "ts": "2022-09-10T10:00:00Z",
+            "src": "BR_SRC_01",
+            "dst": "BR_MULE_HUB",
+            "amt": 5000.0,
+            "fmt": "Wire",
+            "hop": 1
+          },
+          {
+            "tx_id": 19,
+            "edge_id": "e:19:2",
+            "ts": "2022-09-10T10:02:00Z",
+            "src": "BR_SRC_02",
+            "dst": "BR_MULE_HUB",
+            "amt": 5100.0,
+            "fmt": "Wire",
+            "hop": 1
+          },
+          {
+            "tx_id": 20,
+            "edge_id": "e:20:3",
+            "ts": "2022-09-10T10:04:00Z",
+            "src": "BR_SRC_03",
+            "dst": "BR_MULE_HUB",
+            "amt": 4900.0,
+            "fmt": "Wire",
+            "hop": 1
+          },
+          {
+            "tx_id": 21,
+            "edge_id": "e:21:4",
+            "ts": "2022-09-10T10:06:00Z",
+            "src": "BR_SRC_04",
+            "dst": "BR_MULE_HUB",
+            "amt": 5200.0,
+            "fmt": "Wire",
+            "hop": 1
+          },
+          {
+            "tx_id": 22,
+            "edge_id": "e:22:5",
+            "ts": "2022-09-10T10:08:00Z",
+            "src": "BR_SRC_05",
+            "dst": "BR_MULE_HUB",
+            "amt": 4800.0,
+            "fmt": "Wire",
+            "hop": 1
+          },
+          {
+            "tx_id": 23,
+            "edge_id": "e:23:6",
+            "ts": "2022-09-10T10:10:00Z",
+            "src": "BR_SRC_06",
+            "dst": "BR_MULE_HUB",
+            "amt": 5300.0,
+            "fmt": "Wire",
+            "hop": 1
+          },
+          {
+            "tx_id": 24,
+            "edge_id": "e:24:7",
+            "ts": "2022-09-10T10:12:00Z",
+            "src": "BR_SRC_07",
+            "dst": "BR_MULE_HUB",
+            "amt": 5050.0,
+            "fmt": "Wire",
+            "hop": 1
+          },
+          {
+            "tx_id": 25,
+            "edge_id": "e:25:8",
+            "ts": "2022-09-10T10:14:00Z",
+            "src": "BR_SRC_08",
+            "dst": "BR_MULE_HUB",
+            "amt": 4950.0,
+            "fmt": "Wire",
+            "hop": 1
+          },
+          {
+            "tx_id": 26,
+            "edge_id": "e:26:9",
+            "ts": "2022-09-10T10:16:00Z",
+            "src": "BR_SRC_09",
+            "dst": "BR_MULE_HUB",
+            "amt": 5150.0,
+            "fmt": "Wire",
+            "hop": 1
+          },
+          {
+            "tx_id": 27,
+            "edge_id": "e:27:10",
+            "ts": "2022-09-10T10:18:00Z",
+            "src": "BR_SRC_10",
+            "dst": "BR_MULE_HUB",
+            "amt": 5250.0,
+            "fmt": "Wire",
+            "hop": 1
+          },
+          {
+            "tx_id": 28,
+            "edge_id": "e:28:11",
+            "ts": "2022-09-10T10:20:00Z",
+            "src": "BR_SRC_11",
+            "dst": "BR_MULE_HUB",
+            "amt": 5400.0,
+            "fmt": "Wire",
+            "hop": 1
+          }
+        ],
+        "cumulative_flows": {
+          "BR_COLLECTOR_Z": {
+            "in_cnt": 0,
+            "out_cnt": 0,
+            "in_amt": 0.0,
+            "out_amt": 0.0
+          },
+          "BR_MULE_HUB": {
+            "in_cnt": 11,
+            "out_cnt": 0,
+            "in_amt": 56100.0,
+            "out_amt": 0.0
+          },
+          "BR_SRC_01": {
+            "in_cnt": 0,
+            "out_cnt": 1,
+            "in_amt": 0.0,
+            "out_amt": 5000.0
+          },
+          "BR_SRC_02": {
+            "in_cnt": 0,
+            "out_cnt": 1,
+            "in_amt": 0.0,
+            "out_amt": 5100.0
+          },
+          "BR_SRC_03": {
+            "in_cnt": 0,
+            "out_cnt": 1,
+            "in_amt": 0.0,
+            "out_amt": 4900.0
+          },
+          "BR_SRC_04": {
+            "in_cnt": 0,
+            "out_cnt": 1,
+            "in_amt": 0.0,
+            "out_amt": 5200.0
+          },
+          "BR_SRC_05": {
+            "in_cnt": 0,
+            "out_cnt": 1,
+            "in_amt": 0.0,
+            "out_amt": 4800.0
+          },
+          "BR_SRC_06": {
+            "in_cnt": 0,
+            "out_cnt": 1,
+            "in_amt": 0.0,
+            "out_amt": 5300.0
+          },
+          "BR_SRC_07": {
+            "in_cnt": 0,
+            "out_cnt": 1,
+            "in_amt": 0.0,
+            "out_amt": 5050.0
+          },
+          "BR_SRC_08": {
+            "in_cnt": 0,
+            "out_cnt": 1,
+            "in_amt": 0.0,
+            "out_amt": 4950.0
+          },
+          "BR_SRC_09": {
+            "in_cnt": 0,
+            "out_cnt": 1,
+            "in_amt": 0.0,
+            "out_amt": 5150.0
+          },
+          "BR_SRC_10": {
+            "in_cnt": 0,
+            "out_cnt": 1,
+            "in_amt": 0.0,
+            "out_amt": 5250.0
+          },
+          "BR_SRC_11": {
+            "in_cnt": 0,
+            "out_cnt": 1,
+            "in_amt": 0.0,
+            "out_amt": 5400.0
+          }
+        }
+      },
+      {
+        "hop": 2,
+        "label": "Hop 2: Funds consolidated into collector / destination account(s) across 1 transfer(s).",
+        "tx_count": 1,
+        "amount_moved": 50000.0,
+        "cumulative_amount": 106100.0,
+        "active_accounts": [
+          "BR_COLLECTOR_Z",
+          "BR_MULE_HUB"
+        ],
+        "accounts_up_to_hop": [
+          "BR_COLLECTOR_Z",
+          "BR_MULE_HUB",
+          "BR_SRC_01",
+          "BR_SRC_02",
+          "BR_SRC_03",
+          "BR_SRC_04",
+          "BR_SRC_05",
+          "BR_SRC_06",
+          "BR_SRC_07",
+          "BR_SRC_08",
+          "BR_SRC_09",
+          "BR_SRC_10",
+          "BR_SRC_11"
+        ],
+        "accounts_up_to_hop_count": 13,
+        "edge_ids_at_hop": [
+          "e:29:12"
+        ],
+        "edge_ids_up_to_hop": [
+          "e:18:1",
+          "e:19:2",
+          "e:20:3",
+          "e:21:4",
+          "e:22:5",
+          "e:23:6",
+          "e:24:7",
+          "e:25:8",
+          "e:26:9",
+          "e:27:10",
+          "e:28:11",
+          "e:29:12"
+        ],
+        "edges": [
+          {
+            "tx_id": 29,
+            "edge_id": "e:29:12",
+            "ts": "2022-09-10T10:22:00Z",
+            "src": "BR_MULE_HUB",
+            "dst": "BR_COLLECTOR_Z",
+            "amt": 50000.0,
+            "fmt": "Wire",
+            "hop": 2
+          }
+        ],
+        "cumulative_flows": {
+          "BR_COLLECTOR_Z": {
+            "in_cnt": 1,
+            "out_cnt": 0,
+            "in_amt": 50000.0,
+            "out_amt": 0.0
+          },
+          "BR_MULE_HUB": {
+            "in_cnt": 11,
+            "out_cnt": 1,
+            "in_amt": 56100.0,
+            "out_amt": 50000.0
+          },
+          "BR_SRC_01": {
+            "in_cnt": 0,
+            "out_cnt": 1,
+            "in_amt": 0.0,
+            "out_amt": 5000.0
+          },
+          "BR_SRC_02": {
+            "in_cnt": 0,
+            "out_cnt": 1,
+            "in_amt": 0.0,
+            "out_amt": 5100.0
+          },
+          "BR_SRC_03": {
+            "in_cnt": 0,
+            "out_cnt": 1,
+            "in_amt": 0.0,
+            "out_amt": 4900.0
+          },
+          "BR_SRC_04": {
+            "in_cnt": 0,
+            "out_cnt": 1,
+            "in_amt": 0.0,
+            "out_amt": 5200.0
+          },
+          "BR_SRC_05": {
+            "in_cnt": 0,
+            "out_cnt": 1,
+            "in_amt": 0.0,
+            "out_amt": 4800.0
+          },
+          "BR_SRC_06": {
+            "in_cnt": 0,
+            "out_cnt": 1,
+            "in_amt": 0.0,
+            "out_amt": 5300.0
+          },
+          "BR_SRC_07": {
+            "in_cnt": 0,
+            "out_cnt": 1,
+            "in_amt": 0.0,
+            "out_amt": 5050.0
+          },
+          "BR_SRC_08": {
+            "in_cnt": 0,
+            "out_cnt": 1,
+            "in_amt": 0.0,
+            "out_amt": 4950.0
+          },
+          "BR_SRC_09": {
+            "in_cnt": 0,
+            "out_cnt": 1,
+            "in_amt": 0.0,
+            "out_amt": 5150.0
+          },
+          "BR_SRC_10": {
+            "in_cnt": 0,
+            "out_cnt": 1,
+            "in_amt": 0.0,
+            "out_amt": 5250.0
+          },
+          "BR_SRC_11": {
+            "in_cnt": 0,
+            "out_cnt": 1,
+            "in_amt": 0.0,
+            "out_amt": 5400.0
+          }
+        }
+      }
+    ],
+    "fund_movement": {
+      "sources": [
+        "BR_SRC_01",
+        "BR_SRC_02",
+        "BR_SRC_03",
+        "BR_SRC_04",
+        "BR_SRC_06",
+        "BR_SRC_07",
+        "BR_SRC_08",
+        "BR_SRC_09",
+        "BR_SRC_10",
+        "BR_SRC_11",
+        "BR_SRC_05"
+      ],
+      "intermediaries": [],
+      "consolidators": [
+        "BR_MULE_HUB",
+        "BR_COLLECTOR_Z"
+      ],
+      "terminal_receivers": [
+        "BR_COLLECTOR_Z"
+      ],
+      "note": "Roles are inferred from observed internal transfers; external bank settlements outside the CSV/stream window are not observable."
+    },
+    "explanations": [
+      {
+        "acc": "BR_COLLECTOR_Z",
+        "risk": 0.9988,
+        "reasons": [
+          {
+            "text": "Flagged by the model on its overall pattern",
+            "severity": 1,
+            "tx_ids": []
+          }
+        ]
+      },
+      {
+        "acc": "BR_MULE_HUB",
+        "risk": 1.0,
+        "reasons": [
+          {
+            "text": "Low fund retention: forwarded 89.1% across 11 incoming transfers ($50,000.00 of $56,100.00)",
+            "severity": 3,
+            "tx_ids": [
+              29,
+              28,
+              27,
+              26,
+              25,
+              24,
+              23,
+              22,
+              21,
+              20,
+              19,
+              18
+            ]
+          },
+          {
+            "text": "Received from 11 distinct accounts on 2022-09-10",
+            "severity": 1,
+            "tx_ids": [
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28
+            ]
+          }
+        ]
+      },
+      {
+        "acc": "BR_SRC_01",
+        "risk": 0.6698,
+        "reasons": [
+          {
+            "text": "Flagged by the model on its overall pattern",
+            "severity": 1,
+            "tx_ids": []
+          }
+        ]
+      },
+      {
+        "acc": "BR_SRC_02",
+        "risk": 0.6698,
+        "reasons": [
+          {
+            "text": "Flagged by the model on its overall pattern",
+            "severity": 1,
+            "tx_ids": []
+          }
+        ]
+      },
+      {
+        "acc": "BR_SRC_03",
+        "risk": 0.6698,
+        "reasons": [
+          {
+            "text": "Flagged by the model on its overall pattern",
+            "severity": 1,
+            "tx_ids": []
+          }
+        ]
+      },
+      {
+        "acc": "BR_SRC_04",
+        "risk": 0.6698,
+        "reasons": [
+          {
+            "text": "Flagged by the model on its overall pattern",
+            "severity": 1,
+            "tx_ids": []
+          }
+        ]
+      },
+      {
+        "acc": "BR_SRC_05",
+        "risk": 0.6638,
+        "reasons": [
+          {
+            "text": "Flagged by the model on its overall pattern",
+            "severity": 1,
+            "tx_ids": []
+          }
+        ]
+      },
+      {
+        "acc": "BR_SRC_06",
+        "risk": 0.6698,
+        "reasons": [
+          {
+            "text": "Flagged by the model on its overall pattern",
+            "severity": 1,
+            "tx_ids": []
+          }
+        ]
+      },
+      {
+        "acc": "BR_SRC_07",
+        "risk": 0.6698,
+        "reasons": [
+          {
+            "text": "Flagged by the model on its overall pattern",
+            "severity": 1,
+            "tx_ids": []
+          }
+        ]
+      },
+      {
+        "acc": "BR_SRC_08",
+        "risk": 0.6698,
+        "reasons": [
+          {
+            "text": "Flagged by the model on its overall pattern",
+            "severity": 1,
+            "tx_ids": []
+          }
+        ]
+      },
+      {
+        "acc": "BR_SRC_09",
+        "risk": 0.6698,
+        "reasons": [
+          {
+            "text": "Flagged by the model on its overall pattern",
+            "severity": 1,
+            "tx_ids": []
+          }
+        ]
+      },
+      {
+        "acc": "BR_SRC_10",
+        "risk": 0.6698,
+        "reasons": [
+          {
+            "text": "Flagged by the model on its overall pattern",
+            "severity": 1,
+            "tx_ids": []
+          }
+        ]
+      },
+      {
+        "acc": "BR_SRC_11",
+        "risk": 0.6698,
+        "reasons": [
+          {
+            "text": "Flagged by the model on its overall pattern",
+            "severity": 1,
+            "tx_ids": []
+          }
+        ]
+      }
+    ],
+    "freeze_recommendations": [
+      {
+        "id": 2,
+        "acc": "BR_MULE_HUB",
+        "ring_id": null,
+        "risk_score": 0.999956488609314,
+        "evidence_json": "{\"top_reason\": \"Received from 11 distinct accounts on 2022-09-10\", \"tx_id\": 29}",
+        "reason": "Urgent review required: risk 100.0% crossed critical threshold 90%",
+        "status": "recommended",
+        "actor": "analyst",
+        "approved_by": "",
+        "created_at": "2026-12-11T20:41:44Z",
+        "updated_at": "2026-12-11T20:41:44Z",
+        "evidence": {
+          "top_reason": "Received from 11 distinct accounts on 2022-09-10",
+          "tx_id": 29
+        },
+        "model_risk": 0.999956488609314,
+        "rationale": "Urgent review required: risk 100.0% crossed critical threshold 90%",
+        "requested_by": "analyst"
+      },
+      {
+        "id": 1,
+        "acc": "BR_COLLECTOR_Z",
+        "ring_id": null,
+        "risk_score": 0.9987745881080627,
+        "evidence_json": "{\"top_reason\": \"Flagged by XGBoost model on live transaction pattern\", \"tx_id\": 29}",
+        "reason": "Urgent review required: risk 99.9% crossed critical threshold 90%",
+        "status": "recommended",
+        "actor": "analyst",
+        "approved_by": "",
+        "created_at": "2026-12-11T20:41:44Z",
+        "updated_at": "2026-12-11T20:41:44Z",
+        "evidence": {
+          "top_reason": "Flagged by XGBoost model on live transaction pattern",
+          "tx_id": 29
+        },
+        "model_risk": 0.9987745881080627,
+        "rationale": "Urgent review required: risk 99.9% crossed critical threshold 90%",
+        "requested_by": "analyst"
+      }
+    ],
+    "notes": [],
+    "case_id": null,
+    "elements": {
+      "nodes": [
+        {
+          "data": {
+            "id": "BR_COLLECTOR_Z",
+            "label": "BR_COLLECTOR_Z",
+            "risk": 0.9988,
+            "risk_pct": 99.9,
+            "band": "High",
+            "in_ring": true,
+            "role": "Collector / Destination",
+            "role_code": "collector",
+            "in_cnt": 1,
+            "out_cnt": 0,
+            "in_amt": 50000.0,
+            "out_amt": 0.0,
+            "detection_status": "Freeze Recommended"
+          }
+        },
+        {
+          "data": {
+            "id": "BR_MULE_HUB",
+            "label": "BR_MULE_HUB",
+            "risk": 1.0,
+            "risk_pct": 100.0,
+            "band": "High",
+            "in_ring": true,
+            "role": "Collector / Consolidator",
+            "role_code": "collector",
+            "in_cnt": 11,
+            "out_cnt": 1,
+            "in_amt": 56100.0,
+            "out_amt": 50000.0,
+            "detection_status": "Freeze Recommended"
+          }
+        },
+        {
+          "data": {
+            "id": "BR_SRC_01",
+            "label": "BR_SRC_01",
+            "risk": 0.6698,
+            "risk_pct": 67.0,
+            "band": "Medium",
+            "in_ring": true,
+            "role": "Source Account",
+            "role_code": "source",
+            "in_cnt": 0,
+            "out_cnt": 1,
+            "in_amt": 0.0,
+            "out_amt": 5000.0,
+            "detection_status": "Normal"
+          }
+        },
+        {
+          "data": {
+            "id": "BR_SRC_02",
+            "label": "BR_SRC_02",
+            "risk": 0.6698,
+            "risk_pct": 67.0,
+            "band": "Medium",
+            "in_ring": true,
+            "role": "Source Account",
+            "role_code": "source",
+            "in_cnt": 0,
+            "out_cnt": 1,
+            "in_amt": 0.0,
+            "out_amt": 5100.0,
+            "detection_status": "Normal"
+          }
+        },
+        {
+          "data": {
+            "id": "BR_SRC_03",
+            "label": "BR_SRC_03",
+            "risk": 0.6698,
+            "risk_pct": 67.0,
+            "band": "Medium",
+            "in_ring": true,
+            "role": "Source Account",
+            "role_code": "source",
+            "in_cnt": 0,
+            "out_cnt": 1,
+            "in_amt": 0.0,
+            "out_amt": 4900.0,
+            "detection_status": "Normal"
+          }
+        },
+        {
+          "data": {
+            "id": "BR_SRC_04",
+            "label": "BR_SRC_04",
+            "risk": 0.6698,
+            "risk_pct": 67.0,
+            "band": "Medium",
+            "in_ring": true,
+            "role": "Source Account",
+            "role_code": "source",
+            "in_cnt": 0,
+            "out_cnt": 1,
+            "in_amt": 0.0,
+            "out_amt": 5200.0,
+            "detection_status": "Normal"
+          }
+        },
+        {
+          "data": {
+            "id": "BR_SRC_05",
+            "label": "BR_SRC_05",
+            "risk": 0.6638,
+            "risk_pct": 66.4,
+            "band": "Medium",
+            "in_ring": true,
+            "role": "Source Account",
+            "role_code": "source",
+            "in_cnt": 0,
+            "out_cnt": 1,
+            "in_amt": 0.0,
+            "out_amt": 4800.0,
+            "detection_status": "Normal"
+          }
+        },
+        {
+          "data": {
+            "id": "BR_SRC_06",
+            "label": "BR_SRC_06",
+            "risk": 0.6698,
+            "risk_pct": 67.0,
+            "band": "Medium",
+            "in_ring": true,
+            "role": "Source Account",
+            "role_code": "source",
+            "in_cnt": 0,
+            "out_cnt": 1,
+            "in_amt": 0.0,
+            "out_amt": 5300.0,
+            "detection_status": "Normal"
+          }
+        },
+        {
+          "data": {
+            "id": "BR_SRC_07",
+            "label": "BR_SRC_07",
+            "risk": 0.6698,
+            "risk_pct": 67.0,
+            "band": "Medium",
+            "in_ring": true,
+            "role": "Source Account",
+            "role_code": "source",
+            "in_cnt": 0,
+            "out_cnt": 1,
+            "in_amt": 0.0,
+            "out_amt": 5050.0,
+            "detection_status": "Normal"
+          }
+        },
+        {
+          "data": {
+            "id": "BR_SRC_08",
+            "label": "BR_SRC_08",
+            "risk": 0.6698,
+            "risk_pct": 67.0,
+            "band": "Medium",
+            "in_ring": true,
+            "role": "Source Account",
+            "role_code": "source",
+            "in_cnt": 0,
+            "out_cnt": 1,
+            "in_amt": 0.0,
+            "out_amt": 4950.0,
+            "detection_status": "Normal"
+          }
+        },
+        {
+          "data": {
+            "id": "BR_SRC_09",
+            "label": "BR_SRC_09",
+            "risk": 0.6698,
+            "risk_pct": 67.0,
+            "band": "Medium",
+            "in_ring": true,
+            "role": "Source Account",
+            "role_code": "source",
+            "in_cnt": 0,
+            "out_cnt": 1,
+            "in_amt": 0.0,
+            "out_amt": 5150.0,
+            "detection_status": "Normal"
+          }
+        },
+        {
+          "data": {
+            "id": "BR_SRC_10",
+            "label": "BR_SRC_10",
+            "risk": 0.6698,
+            "risk_pct": 67.0,
+            "band": "Medium",
+            "in_ring": true,
+            "role": "Source Account",
+            "role_code": "source",
+            "in_cnt": 0,
+            "out_cnt": 1,
+            "in_amt": 0.0,
+            "out_amt": 5250.0,
+            "detection_status": "Normal"
+          }
+        },
+        {
+          "data": {
+            "id": "BR_SRC_11",
+            "label": "BR_SRC_11",
+            "risk": 0.6698,
+            "risk_pct": 67.0,
+            "band": "Medium",
+            "in_ring": true,
+            "role": "Source Account",
+            "role_code": "source",
+            "in_cnt": 0,
+            "out_cnt": 1,
+            "in_amt": 0.0,
+            "out_amt": 5400.0,
+            "detection_status": "Normal"
+          }
+        }
+      ],
+      "edges": [
+        {
+          "data": {
+            "id": "e:18:1",
+            "tx_id": 18,
+            "source": "BR_SRC_01",
+            "target": "BR_MULE_HUB",
+            "amt": 5000.0,
+            "ts": "2022-09-10T10:00:00Z",
+            "fmt": "Wire",
+            "hop": 1,
+            "internal": true
+          }
+        },
+        {
+          "data": {
+            "id": "e:19:2",
+            "tx_id": 19,
+            "source": "BR_SRC_02",
+            "target": "BR_MULE_HUB",
+            "amt": 5100.0,
+            "ts": "2022-09-10T10:02:00Z",
+            "fmt": "Wire",
+            "hop": 1,
+            "internal": true
+          }
+        },
+        {
+          "data": {
+            "id": "e:20:3",
+            "tx_id": 20,
+            "source": "BR_SRC_03",
+            "target": "BR_MULE_HUB",
+            "amt": 4900.0,
+            "ts": "2022-09-10T10:04:00Z",
+            "fmt": "Wire",
+            "hop": 1,
+            "internal": true
+          }
+        },
+        {
+          "data": {
+            "id": "e:21:4",
+            "tx_id": 21,
+            "source": "BR_SRC_04",
+            "target": "BR_MULE_HUB",
+            "amt": 5200.0,
+            "ts": "2022-09-10T10:06:00Z",
+            "fmt": "Wire",
+            "hop": 1,
+            "internal": true
+          }
+        },
+        {
+          "data": {
+            "id": "e:22:5",
+            "tx_id": 22,
+            "source": "BR_SRC_05",
+            "target": "BR_MULE_HUB",
+            "amt": 4800.0,
+            "ts": "2022-09-10T10:08:00Z",
+            "fmt": "Wire",
+            "hop": 1,
+            "internal": true
+          }
+        },
+        {
+          "data": {
+            "id": "e:23:6",
+            "tx_id": 23,
+            "source": "BR_SRC_06",
+            "target": "BR_MULE_HUB",
+            "amt": 5300.0,
+            "ts": "2022-09-10T10:10:00Z",
+            "fmt": "Wire",
+            "hop": 1,
+            "internal": true
+          }
+        },
+        {
+          "data": {
+            "id": "e:24:7",
+            "tx_id": 24,
+            "source": "BR_SRC_07",
+            "target": "BR_MULE_HUB",
+            "amt": 5050.0,
+            "ts": "2022-09-10T10:12:00Z",
+            "fmt": "Wire",
+            "hop": 1,
+            "internal": true
+          }
+        },
+        {
+          "data": {
+            "id": "e:25:8",
+            "tx_id": 25,
+            "source": "BR_SRC_08",
+            "target": "BR_MULE_HUB",
+            "amt": 4950.0,
+            "ts": "2022-09-10T10:14:00Z",
+            "fmt": "Wire",
+            "hop": 1,
+            "internal": true
+          }
+        },
+        {
+          "data": {
+            "id": "e:26:9",
+            "tx_id": 26,
+            "source": "BR_SRC_09",
+            "target": "BR_MULE_HUB",
+            "amt": 5150.0,
+            "ts": "2022-09-10T10:16:00Z",
+            "fmt": "Wire",
+            "hop": 1,
+            "internal": true
+          }
+        },
+        {
+          "data": {
+            "id": "e:27:10",
+            "tx_id": 27,
+            "source": "BR_SRC_10",
+            "target": "BR_MULE_HUB",
+            "amt": 5250.0,
+            "ts": "2022-09-10T10:18:00Z",
+            "fmt": "Wire",
+            "hop": 1,
+            "internal": true
+          }
+        },
+        {
+          "data": {
+            "id": "e:28:11",
+            "tx_id": 28,
+            "source": "BR_SRC_11",
+            "target": "BR_MULE_HUB",
+            "amt": 5400.0,
+            "ts": "2022-09-10T10:20:00Z",
+            "fmt": "Wire",
+            "hop": 1,
+            "internal": true
+          }
+        },
+        {
+          "data": {
+            "id": "e:29:12",
+            "tx_id": 29,
+            "source": "BR_MULE_HUB",
+            "target": "BR_COLLECTOR_Z",
+            "amt": 50000.0,
+            "ts": "2022-09-10T10:22:00Z",
+            "fmt": "Wire",
+            "hop": 2,
+            "internal": true
+          }
+        }
+      ]
+    }
+  },
+  "id": "0c3e47ecee0e4ff4a005887ab1f33e64",
+  "rings_count": 0,
+  "summary_text": "",
+  "actor": "analyst",
+  "created_at": "2026-12-11T20:41:44Z",
+  "report_code": "REPORT_002",
+  "analysis_type_label": "UPLOADED DATA ANALYSIS",
+  "generated_date": "2026-12-11",
+  "generated_time": "20:41:54 UTC",
+  "investigator_id": "analyst",
+  "status": "finalized"
+}

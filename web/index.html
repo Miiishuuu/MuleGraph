@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MULEGRAPH INTELLIGENCE — AI-Powered Financial Network Intelligence</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <div class="app-shell">
+    <div id="sidebar-backdrop" class="sidebar-backdrop hidden" aria-hidden="true"></div>
+
+    <aside id="app-sidebar" class="sidebar" aria-label="Primary Navigation">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="32" height="32" fill="none">
+            <rect width="36" height="36" rx="8" fill="#1e293b" stroke="rgba(59,130,246,0.45)" stroke-width="1.2"></rect>
+            <path d="M9 11L18 8L27 11L18 18L9 11Z" stroke="#60a5fa" stroke-width="1.5" stroke-linejoin="round"></path>
+            <path d="M9 11L11 25L18 18L25 25L27 11" stroke="#a78bfa" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path>
+            <circle cx="9" cy="11" r="2.3" fill="#3b82f6"></circle>
+            <circle cx="27" cy="11" r="2.3" fill="#3b82f6"></circle>
+            <circle cx="11" cy="25" r="2.3" fill="#60a5fa"></circle>
+            <circle cx="25" cy="25" r="2.3" fill="#60a5fa"></circle>
+            <circle cx="18" cy="18" r="3" fill="#7c3aed" stroke="#ffffff" stroke-width="1.1"></circle>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">MULEGRAPH</div>
+          <div class="brand-kicker">INTELLIGENCE</div>
+          <div class="brand-sub">AI-Powered Financial Network Intelligence</div>
+        </div>
+      </div>
+
+      <div class="nav-section-label">Platform</div>
+      <nav class="nav-list">
+        <a href="#/overview" class="nav-link" data-route="overview">
+          <span class="nav-item-main">
+            <svg class="nav-ico" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect></svg>
+            <span>Overview</span>
+          </span>
+        </a>
+        <a href="#/live" class="nav-link" data-route="live">
+          <span class="nav-item-main">
+            <svg class="nav-ico" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+            <span>Live Intelligence</span>
+          </span>
+          <span id="nav-alert-badge" class="nav-badge hidden" aria-label="Unread alerts">0</span>
+        </a>
+        <a href="#/data" class="nav-link" data-route="data">
+          <span class="nav-item-main">
+            <svg class="nav-ico" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+            <span>Data Analysis</span>
+          </span>
+        </a>
+        <a href="#/reports" class="nav-link" data-route="reports">
+          <span class="nav-item-main">
+            <svg class="nav-ico" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M14 2v6h6M8 13h8M8 17h5"></path></svg>
+            <span>Investigation Reports</span>
+          </span>
+        </a>
+        <a href="#/audit" class="nav-link" data-route="audit">
+          <span class="nav-item-main">
+            <svg class="nav-ico" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="M9 12l2 2 4-4"></path></svg>
+            <span>Compliance &amp; Audit</span>
+          </span>
+        </a>
+      </nav>
+
+      <div class="sidebar-card">
+        <div class="sidebar-card-title">Network Source</div>
+        <div id="sidebar-source-badge" class="source-chip">Initializing...</div>
+        <div class="sidebar-card-meta">Models: XGBoost + Rules R1–R5</div>
+      </div>
+
+      <div class="sidebar-footer">
+        <button id="btn-open-assistant" class="btn btn-ai btn-sm" type="button">AI Investigation Assistant</button>
+        <button id="btn-open-settings" class="btn btn-dark-ghost btn-sm" type="button">Threshold &amp; Settings</button>
+        <button id="btn-shortcuts" class="btn btn-dark-ghost btn-sm" type="button" aria-label="Keyboard shortcuts">Shortcuts (?)</button>
+      </div>
+    </aside>
+
+    <div class="main-column">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="btn-menu-toggle" class="btn btn-outline btn-sm mobile-only" type="button" aria-label="Open navigation menu">☰</button>
+          <div class="search-wrap">
+            <label class="sr-only" for="global-search">Search account or ring ID</label>
+            <input id="global-search" type="search" placeholder="Search account ID (press /)..." autocomplete="off" />
+            <div id="global-search-menu" class="search-dropdown hidden" role="listbox"></div>
+          </div>
+        </div>
+        <div class="topbar-controls">
+          <div class="k-control" title="Top-K high-risk accounts evaluated for network clustering">
+            <label for="global-k-slider">Scope K: <strong id="global-k-value">200</strong></label>
+            <input id="global-k-slider" type="range" min="20" max="1000" step="10" value="200" />
+          </div>
+          <button id="btn-sound-toggle" class="btn btn-outline btn-sm" type="button" aria-pressed="true" title="Toggle alert audio chime">Sound On</button>
+          <button id="btn-threshold-pill" class="btn btn-outline btn-sm tabular" type="button" title="Configure alert risk threshold">Threshold: 70%</button>
+          <span id="ws-status-pill" class="pill pill-muted">connecting</span>
+        </div>
+      </header>
+
+      <main id="main-content" class="page-content" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div id="ai-alert-popup-stack" class="ai-alert-stack" aria-live="polite"></div>
+
+  <aside id="assistant-drawer" class="assistant-drawer hidden" aria-label="AI Investigation Assistant">
+    <div class="assistant-head">
+      <div class="row-gap">
+        <span class="ai-dot"></span>
+        <div>
+          <div class="assistant-title">MuleGraph AI Assistant</div>
+          <div class="assistant-sub">Grounded Deterministic Engine (Live &amp; Graph Store)</div>
+        </div>
+      </div>
+      <button id="btn-close-assistant" class="btn btn-outline btn-sm" type="button" aria-label="Close assistant">✕</button>
+    </div>
+    <div id="assistant-messages" class="assistant-messages"></div>
+    <div class="assistant-chips" id="assistant-chips"></div>
+    <form id="assistant-form" class="assistant-form">
+      <input id="assistant-input" type="text" placeholder="Ask about an account, ring (MR-001), or hop trace..." autocomplete="off" />
+      <button class="btn btn-primary btn-sm" type="submit">Ask</button>
+    </form>
+  </aside>
+
+  <div id="toast-region" class="toast-region" aria-live="polite"></div>
+  <div id="live-aria-region" class="sr-only" aria-live="polite"></div>
+  <div id="modal-root" class="modal-backdrop hidden" role="dialog" aria-modal="true"></div>
+
+  <script src="/vendor/cytoscape.min.js"></script>
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>
